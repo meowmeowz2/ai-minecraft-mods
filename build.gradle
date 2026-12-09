@@ -10,6 +10,17 @@ base {
     archivesName = project.archives_base_name
 }
 
+loom {
+    splitEnvironmentSourceSets()
+
+    mods {
+        "examplemod" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
@@ -20,9 +31,14 @@ dependencies {
 processResources {
     inputs.property "version", project.version
     inputs.property "mod_id", project.mod_id
+    inputs.property "mod_name", project.mod_name
 
     filesMatching("fabric.mod.json") {
-        expand("version": project.version, "mod_id": project.mod_id)
+        expand(
+            "version": project.version,
+            "mod_id": project.mod_id,
+            "mod_name": project.mod_name
+        )
     }
 }
 
