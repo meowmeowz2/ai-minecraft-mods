@@ -14,7 +14,7 @@ loom {
     splitEnvironmentSourceSets()
 
     mods {
-        "examplemod" {
+        "${project.mod_id}" {
             sourceSet sourceSets.main
             sourceSet sourceSets.client
         }
