@@ -41,7 +41,7 @@ public final class ModItems {
     private static Item registerArmor(String name, EquipmentType type) {
         Item.Settings settings = new Item.Settings()
                 .armor(ModArmorMaterials.LUMENITE, type)
-                .maxDamage(type.getDurability(ModArmorMaterials.BASE_DURABILITY));
+                .maxDamage(type.getMaxDamage(ModArmorMaterials.BASE_DURABILITY));
         return register(name, settings);
     }
 
