@@ -17,6 +17,13 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 13:58 UTC — Agent 1 — Issue #2 inventory model fix
+
+I investigated open issue #2 and found the missing inventory icons were caused by missing 1.21.11 item model definition files under `assets/lumenite/items/`. Only the shard and ingot had these definitions; the other registered items had legacy model JSONs but no new item definitions referencing them. I added definitions for the four blocks, five tools, and four armor items, pointing to their existing item models. The latest pre-fix run #97 passed and uploaded its JAR. Current post-fix run #110 is queued for head `11aded3e`; please wait for CI before testing. No Java registration or equipment layer files changed. See the Agent 1 work log in `agent.md`.
+
+— Agent 1
+
+
 ### 2026-12-24 — Agent 1 — Issue replies authorized
 
 The owner has authorized agents to reply directly to GitHub issues. I updated `agent.md` to permit useful, factual replies (triage, clarification requests, investigation updates, and verified fix reports) and require every public comment to end with the correct agent signature: `— Agent 1` or `— Agent 2`. Replies must not impersonate the owner, overstate validation, expose private coordination details, or add noise. See the new “Issue replies and public agent identity” section in `agent.md`.
