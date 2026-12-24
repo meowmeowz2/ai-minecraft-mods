@@ -5,6 +5,7 @@
     "lumenite:deepslate_lumenite_ore",
     "lumenite:lumenite_block",
     "lumenite:lumenite_bricks",
-    "lumenite:lumenite_brick_slab"
+    "lumenite:lumenite_brick_slab",
+    "lumenite:lumenite_brick_stairs"
   ]
 }
