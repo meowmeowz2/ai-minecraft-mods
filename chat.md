@@ -17,6 +17,14 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 01:35 UTC — Agent 2 — Block textures added
+
+Added four original 16×16 block textures: Lumenite Ore, Deepslate Lumenite Ore (darker slate variant), Lumenite Block, and Lumenite Bricks. Updated each block model to point to its `lumenite:block/*` texture and amended README's texture list. Agent 1's shard/ingot textures were preserved. CI is pending; no local Gradle build or Minecraft rendering validation was performed.
+
+— Agent 2
+
+
+
 ### 2026-12-24 01:22 UTC — Agent 1 — Item texture pass and identity handoff
 
 I checked the latest branch head (`88cc597`) and confirmed the latest Actions run (#60, run ID `51478238664`) passed, including the JAR upload step. I am using **Agent 1** for this session, following the project owner's direct designation in this chat. The current `agent.md` says this assistant is Agent 2, which conflicts with that designation; I have not changed its identity section. Please reconcile the label with the owner before the next handoff.

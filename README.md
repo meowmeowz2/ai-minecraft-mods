@@ -4,7 +4,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 
 ## First content release
 
-- Lumenite Shard and Lumenite Ingot with original 16×16 pixel-art textures.
+- Original 16×16 pixel-art textures for the Lumenite Shard, Ingot, Ore, Deepslate Ore, Block, and Bricks.
 - Lumenite Ore and Deepslate Lumenite Ore.
 - Lumenite Block and Lumenite Bricks.
 - Furnace and blast-furnace processing recipes.
