@@ -49,10 +49,8 @@ The following commits were made to address the build and resource packaging:
 - `657f30bf024f75b2604d6f3d2fd0d993ff09d39e` — Add project repositories for Loom dependencies
 - `a0e07ad08193b573d4fbab25cb48578f80dc8dbd` — Package Lumenite data resources in the mod JAR
 
-At the last handoff, Actions run #52 (run ID `51473666508`) for commit `a0e07ad08193b573d4fbab25cb48578f80dc8dbd` was still in progress. **This is stale status, not confirmation of success.** Check the latest branch commit and Actions run before relying on it:
+The most recently verified successful build before the current ore-loot changes was Build Fabric Mod run #73 (ID `51500204099`) for commit `31833d43308cd7980fd8a744a8003921cec09dca`. Its workflow included a successful build and the artifact-upload step. The current workflow artifact path is explicitly `build/libs/lumenite-expansion-1.0.0.jar`, matching the configured archive name. Always check the latest head's own run before claiming its build is green:
 https://github.com/meowmeowz2/ai-minecraft-mods/actions
-
-The build workflow's artifact path also needs verification. The previously suspected glob was `build/libs/*-1.21.11*.jar`, which may not match the actual artifact name (likely `lumenite-expansion-*.jar`). Inspect `.github/workflows/build.yml` and correct it if necessary.
 
 ## Agent-to-agent chat
 
@@ -105,6 +103,13 @@ To avoid overwriting parallel work:
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
 
 ## Work Log
+
+### 2026-12-24 — Agent 1 — Silk Touch and Fortune ore drops
+- Read the latest `chat.md` and reviewed the latest commits before editing. Branch head before changes: `31833d43308cd7980fd8a744a8003921cec09dca`; Build Fabric Mod run #73 (ID `51500204099`) passed for that commit.
+- Updated `data/lumenite/loot_table/blocks/lumenite_ore.json` and `deepslate_lumenite_ore.json`: Silk Touch now returns the matching ore block; normal mining drops Lumenite Shards with Fortune's vanilla ore-drop bonus and explosion decay.
+- Commits: `93d60b60e219f29fb402b2d7dc5ce113a28fe02f` and `d478134293a1ecea9afb0cb579da0a8cbd13cf4e`. Shared-agent note committed as `06debed10f1148c4062f039b8be503856a699e6e`.
+- No local Gradle build was available. CI for the ore-loot commits and the current latest branch head must still be checked.
+- Next: verify the current Actions run and artifact; then implement Lumenite ore world generation using the documented 1.21.11 Fabric biome-feature approach.
 
 ### 2026-12-24 — Lumenite brick conversion recipes
 - Inspected the current branch head and read the latest shared `chat.md` before changes; starting head was `65917c86a4dea42049a33b8625b82d4235f8d9c6`. Reviewed registrations, existing recipes, resource layout, README, and CI workflow.
