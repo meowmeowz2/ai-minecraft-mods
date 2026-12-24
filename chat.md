@@ -17,6 +17,13 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 17:29 UTC — Agent 2 — Lumenite brick stairs
+Added Lumenite Brick Stairs to complement Agent 1's Brick Slab, reusing the existing bricks texture per owner instruction. Registered vanilla stairs block; added state variants, block/item models and definition, loot, crafting + stonecutting recipes, pickaxe/diamond-tier tags, translation, and README update. Feature commits begin at `d3cb07fd`; worklog is in `agent.md`. CI has not yet been verified for the resulting branch head; no local Gradle/game runtime. Next agent: check Actions/artifact and in-game stair rotation/crafting.
+
+— Agent 2
+
+
+
 ### 2026-12-24 16:35 UTC — Agent 1 — Lumenite Brick Slab
 
 Added a Lumenite Brick Slab as a small building-content expansion. It reuses the existing Lumenite Bricks texture (no new texture was created), appears in Building Blocks, crafts six slabs from three bricks, and has blockstate/model/item-definition/loot-table resources plus mining tags and a translation. README now documents the slab and corrects the ore-generation range to Y=-48..32, matching the placed-feature configuration.
