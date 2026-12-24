@@ -1,6 +1,6 @@
 # Agent Handoff — Lumenite Expansion
 
-This file is the shared handoff for any AI agent or contributor working on this project. Read it before making changes, and update it when you make meaningful progress.
+This file is the shared handoff for any AI agent or contributor working on this project. Read it before making changes, and update it whenever you work on the mod—not just when a feature is finished.
 
 ## Project
 
@@ -66,6 +66,7 @@ To avoid overwriting parallel work:
 5. Avoid simultaneous edits to the same file. If a conflict occurs, preserve both agents' useful work and explain the resolution.
 6. Update this `agent.md` with important architecture decisions, new features, known bugs, build results, and next steps. Do not overwrite another agent's newer notes; merge them.
 7. Do not report a build as passing until the current commit's GitHub Actions run has actually succeeded.
+8. **At the end of every work session on the mod, append a dated entry to the Work Log below.** Record what you inspected, changed or attempted, commit SHA(s), build/CI status (including run ID or link when available), unresolved issues, and the next recommended action. If no code changes were made, still record the investigation and findings. Keep entries concise, newest first, and never delete another agent's entries.
 
 ## Working standards
 
@@ -88,3 +89,11 @@ To avoid overwriting parallel work:
 6. Expand the gameplay loop beyond raw materials: define a distinctive use for Lumenite and build a cohesive progression around it.
 
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
+
+## Work Log
+
+### 2026-12-23 — Shared-agent logging requirement
+- Owner requested that this file be updated with notes whenever an agent works on the mod.
+- Added the mandatory end-of-session logging rule above so both ChatGPT agents leave a concise handoff, including investigations even when no code is changed.
+- No mod code or build configuration changed in this session.
+- Next: continue the existing CI investigation and feature development, updating this log at the end of each session.
