@@ -20,6 +20,10 @@ public final class ModItems {
             new Item.Settings().shovel(ModToolMaterials.LUMENITE, 1.5f, -3.0f));
     public static final Item LUMENITE_HOE = register("lumenite_hoe",
             new Item.Settings().hoe(ModToolMaterials.LUMENITE, 0.0f, -3.0f));
+    public static final Item LUMENITE_AXE = register("lumenite_axe",
+            new Item.Settings().axe(ModToolMaterials.LUMENITE, 5.0f, -3.0f));
+    public static final Item LUMENITE_SWORD = register("lumenite_sword",
+            new Item.Settings().sword(ModToolMaterials.LUMENITE, 3.0f, -2.4f));
 
     public static final Item LUMENITE_HELMET = registerArmor("lumenite_helmet", EquipmentType.HELMET);
     public static final Item LUMENITE_CHESTPLATE = registerArmor("lumenite_chestplate", EquipmentType.CHESTPLATE);
@@ -54,8 +58,10 @@ public final class ModItems {
             entries.add(LUMENITE_PICKAXE);
             entries.add(LUMENITE_SHOVEL);
             entries.add(LUMENITE_HOE);
+            entries.add(LUMENITE_AXE);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> {
+            entries.add(LUMENITE_SWORD);
             entries.add(LUMENITE_HELMET);
             entries.add(LUMENITE_CHESTPLATE);
             entries.add(LUMENITE_LEGGINGS);

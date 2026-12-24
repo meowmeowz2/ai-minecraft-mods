@@ -2,16 +2,16 @@
 
 A Fabric content mod for **Minecraft 1.21.11**.
 
-## First content release
+## Content
 
-- Original 16×16 pixel-art textures for the Lumenite Shard, Ingot, Ore, Deepslate Ore, Block, and Bricks.
-- Lumenite Ore and Deepslate Lumenite Ore.
-- Lumenite Block and Lumenite Bricks.
+- Original 16×16 pixel-art textures for Lumenite materials, blocks, tools, and armor.
+- Lumenite Ore and Deepslate Lumenite Ore, naturally generated in small Overworld veins from Y=-48 to Y=32.
+- Lumenite Block and Lumenite Bricks, with crafting and stonecutting conversions.
+- Lumenite tools: Pickaxe, Shovel, Hoe, Axe, and Sword.
+- A complete Lumenite armor set: Helmet, Chestplate, Leggings, and Boots.
 - Furnace and blast-furnace processing recipes.
-- Stonecutting converts one Lumenite Block into four Lumenite Bricks; four Bricks craft back into one Block.
 - Creative inventory entries and English translations.
 - A two-step advancement progression for discovering and refining Lumenite.
-- Natural Overworld ore generation: small veins of Lumenite Ore in stone and Deepslate Lumenite Ore in deepslate, distributed from Y=-48 to Y=32.
 
 ## Requirements
 
