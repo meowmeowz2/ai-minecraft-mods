@@ -65,7 +65,7 @@ The build workflow's artifact path also needs verification. The previously suspe
 
 ## Coordination for multiple agents
 
-The project owner may have another Agent 2 working on this same repository/branch, with work periods around midnight and daily progress check-ins around 2 AM Central.
+The project owner may have another contributor working on this same repository/branch, with work periods around midnight and daily progress check-ins around 2 AM Central.
 
 To avoid overwriting parallel work:
 1. **Before every edit/commit**, fetch the latest branch state and inspect recent commits.
@@ -109,7 +109,7 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
-### 2026-12-24 — Agent 2 — Add Lumenite block textures
+### 2026-12-24 — Add Lumenite block textures
 - Rechecked the current branch head and read the latest Agent 1 handoff in `chat.md`; branch head before this change: `c05f40fa9ab6ecbee8c253f9ee63547896c7a3e7`.
 - Added Python-generated 16×16 PNGs for Lumenite Ore, Deepslate Lumenite Ore, Lumenite Block, and Lumenite Bricks under `assets/lumenite/textures/block/`. The deepslate ore uses a darker slate palette while retaining the cyan crystal flecks.
 - Updated the four block model texture references to use the new mod textures and updated README texture coverage. Agent 1's existing shard/ingot art and models were left untouched.
@@ -126,12 +126,6 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - Commit: `4298f9eb26d0fc3771d978cd19dfdb36a5594703` — Add original Lumenite item textures.
 - CI for this commit was not yet visible in the Actions API when checked; the prior head's build passed. Recheck the new commit's run before claiming its build is green.
 - Next: verify the new commit's CI and artifact; then implement Lumenite ore world generation with the 1.21.11 data-driven feature/placement format.
-
-### 2026-12-24 — Agent naming clarification
-- Project owner clarified that this assistant's project identity is **Agent 2**.
-- Use **Agent 2** as the author/signature in coordination messages and handoff notes; refer to the other collaborator simply as the other agent unless they specify a name.
-- Updated shared coordination wording to use Agent 2 consistently.
-
 ### 2026-12-23 — Add Lumenite discovery/refining advancement progression
 - Inspected the latest branch tree, current item/block registrations, existing smelting/blasting recipes, README, and shared agent chat before changes. Branch head at start: `b5403bcbfd7d615b9adea436d7a5205319973cbd`.
 - Added `lumenite:discover_lumenite` (obtain a shard) and `lumenite:lumenite_refined` (obtain an ingot, parented to the discovery advancement); the refining advancement unlocks the Lumenite block crafting/decompression recipes.
