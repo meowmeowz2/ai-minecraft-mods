@@ -1,7 +1,9 @@
 package dev.meowmeowz2.lumenite.registry;
 
 import dev.meowmeowz2.lumenite.LumeniteMod;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.Item;
+import net.minecraft.item.ItemGroups;
 import net.minecraft.item.Items;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
@@ -20,6 +22,9 @@ public final class ModItems {
     }
 
     public static void initialize() {
-        // Referencing this method loads the registered item fields.
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
+            entries.add(LUMENITE_SHARD);
+            entries.add(LUMENITE_INGOT);
+        });
     }
 }
