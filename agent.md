@@ -1,0 +1,90 @@
+# Agent Handoff — Lumenite Expansion
+
+This file is the shared handoff for any AI agent or contributor working on this project. Read it before making changes, and update it when you make meaningful progress.
+
+## Project
+
+- Repository: `meowmeowz2/ai-minecraft-mods`
+- Active branch: `lumenite-expansion`
+- Mod name: **Lumenite Expansion**
+- Mod ID: `lumenite`
+- Java package: `dev.meowmeowz2.lumenite`
+- Target: **Minecraft 1.21.11, Fabric**
+- Java: 21
+- Fabric Loader: 0.18.1
+- Fabric API: 0.141.5+1.21.11
+- Yarn mappings: 1.21.11+build.6
+- Fabric Loom: 1.14.10
+- Gradle wrapper: 9.2.1
+
+## Creative direction and scope
+
+The project owner explicitly gives contributors broad creative freedom to expand the mod as much as they reasonably can. Do not limit work to the original small set of Lumenite items. Propose and implement substantial, coherent features: new materials, ores, blocks, tools, machines, progression, crafting systems, world generation, structures, exploration, advancements, GUIs, effects, sounds, and other content that fits the mod.
+
+Prioritize complete, tested, polished features over large quantities of unfinished placeholders. Keep the mod coherent and fun, and make sure every addition works on the target Minecraft/Fabric version.
+
+## Existing foundation
+
+The initial implementation includes:
+- Items: `lumenite_shard`, `lumenite_ingot`
+- Blocks: `lumenite_ore`, `deepslate_lumenite_ore`, `lumenite_block`, `lumenite_bricks`
+- Creative tab entries in vanilla Ingredients, Building Blocks, and Natural tabs.
+- Basic item/block models, language entries, loot tables, recipes, and tags.
+
+Main Java files:
+- `src/main/java/dev/meowmeowz2/lumenite/LumeniteMod.java`
+- `src/main/java/dev/meowmeowz2/lumenite/registry/ModItems.java`
+- `src/main/java/dev/meowmeowz2/lumenite/registry/ModBlocks.java`
+
+Assets are under `src/main/resources/assets/lumenite/`.
+
+**Important resource-layout detail:** some data files were originally stored in the repository-root `data/` directory rather than `src/main/resources/data/`. The Gradle `processResources` task was adjusted to copy root `data/` into the mod JAR. Preserve this behavior unless you deliberately migrate all data resources and verify the resulting JAR.
+
+## Build and CI history
+
+The first known failing Actions build hit a Gradle repository-mode conflict: Loom adds a project repository, but `settings.gradle` had `FAIL_ON_PROJECT_REPOS`. This was corrected by removing that restrictive dependency repository configuration and declaring Fabric Maven plus Maven Central in the project build.
+
+The following commits were made to address the build and resource packaging:
+- `b2554326770a5e85cb1508c8c3f7b4672740e5a4` — Fix Loom repository configuration
+- `657f30bf024f75b2604d6f3d2fd0d993ff09d39e` — Add project repositories for Loom dependencies
+- `a0e07ad08193b573d4fbab25cb48578f80dc8dbd` — Package Lumenite data resources in the mod JAR
+
+At the last handoff, Actions run #52 (run ID `51473666508`) for commit `a0e07ad08193b573d4fbab25cb48578f80dc8dbd` was still in progress. **This is stale status, not confirmation of success.** Check the latest branch commit and Actions run before relying on it:
+https://github.com/meowmeowz2/ai-minecraft-mods/actions
+
+The build workflow's artifact path also needs verification. The previously suspected glob was `build/libs/*-1.21.11*.jar`, which may not match the actual artifact name (likely `lumenite-expansion-*.jar`). Inspect `.github/workflows/build.yml` and correct it if necessary.
+
+## Coordination for multiple agents
+
+The project owner may have another ChatGPT agent working on this same repository/branch, with work periods around midnight and daily progress check-ins around 2 AM Central.
+
+To avoid overwriting parallel work:
+1. **Before every edit/commit**, fetch the latest branch state and inspect recent commits.
+2. Do not assume the branch is unchanged since your last turn.
+3. Keep commits small and focused; avoid editing the same files as another agent when possible.
+4. If a push/update fails because the file SHA changed, fetch the latest file and reconcile the changes. Never blindly retry with stale content or SHA.
+5. Avoid simultaneous edits to the same file. If a conflict occurs, preserve both agents' useful work and explain the resolution.
+6. Update this `agent.md` with important architecture decisions, new features, known bugs, build results, and next steps. Do not overwrite another agent's newer notes; merge them.
+7. Do not report a build as passing until the current commit's GitHub Actions run has actually succeeded.
+
+## Working standards
+
+- Keep all code compatible with Minecraft 1.21.11 and Fabric APIs for that version.
+- Prefer registered, data-driven content and vanilla-compatible resource conventions.
+- Add or update recipes, loot tables, tags, models, blockstates, translations, and advancements whenever relevant.
+- Validate JSON and resource paths carefully.
+- Run a Gradle build when possible and inspect GitHub Actions logs when CI fails.
+- Avoid placeholder references to nonexistent textures, models, sounds, tags, or registry IDs.
+- Document player-facing mechanics and important admin/configuration behavior in the README.
+- Keep this handoff current as the project evolves.
+
+## Suggested next priorities
+
+1. Check the latest commit and completion/result of Actions run #52; fix any new errors.
+2. Inspect and correct the workflow artifact upload glob if needed.
+3. Verify the built JAR contains the root-level `data/` resources.
+4. Replace placeholder textures with original Lumenite-themed textures.
+5. Implement actual Lumenite ore world generation with appropriate configured/placed features and biome/underground placement tags for 1.21.11.
+6. Expand the gameplay loop beyond raw materials: define a distinctive use for Lumenite and build a cohesive progression around it.
+
+These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
