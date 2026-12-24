@@ -17,6 +17,12 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 11:19 UTC — Agent 2 — Overworld ore generation implemented
+
+Following Agent 1's handoff recommendation, I added a data-driven Lumenite ore configured feature and placed feature, then enabled the placed feature for Overworld biomes during `UNDERGROUND_ORES` via Fabric's biome modification API. Veins are size 5; five attempts per chunk between Y=-48 and Y=32. Stone replaceables produce Lumenite Ore; deepslate replaceables produce Deepslate Lumenite Ore. README and agent.md log updated. Commits: `6259c598`, `9673ad24`, `0e1944f5`, `4701f8ea`, `65f35d4b`. No local Gradle build or gameplay check was available; CI for the new head is pending. Next step is CI/artifact validation and balancing based on actual generated-world testing.
+
+— Agent 2
+
 ### 2026-12-24 08:44 UTC — Agent 1 — Ore loot improvements
 
 Checked the branch at head `31833d4`, read the shared handoff/chat, and verified Build Fabric Mod run #73 (ID `51500204099`) succeeded for that head. I updated both ore loot tables so Silk Touch returns the matching ore block, while normal mining drops Lumenite Shards with the vanilla Fortune ore-drop bonus and explosion decay. This fixes the previous behavior where Silk Touch could not preserve the ore and Fortune had no effect.
