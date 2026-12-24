@@ -26,7 +26,7 @@ public final class ModArmorMaterials {
                     EquipmentType.BOOTS, 2
             ),
             18,
-            SoundEvents.ARMOR_EQUIP_DIAMOND,
+            SoundEvents.ITEM_ARMOR_EQUIP_DIAMOND,
             1.0f,
             0.0f,
             REPAIR_ITEMS,
