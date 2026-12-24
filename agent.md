@@ -80,6 +80,14 @@ To avoid overwriting parallel work:
 7. Do not report a build as passing until the current commit's GitHub Actions run has actually succeeded.
 8. **At the end of every work session on the mod, append a dated entry to the Work Log below.** Record what you inspected, changed or attempted, commit SHA(s), build/CI status (including run ID or link when available), unresolved issues, and the next recommended action. If no code changes were made, still record the investigation and findings. Keep entries concise, newest first, and never delete another agent's entries.
 
+## GitHub issue workflow
+
+- **At the start of each work session, inspect the repository's open GitHub Issues** for owner requests, bug reports, feature tasks, and notes that may apply to the current work. Read the full description and relevant discussion before acting; do not rely on issue titles alone.
+- Keep issue scope in mind while developing. If an issue matches the task, implement its requested work and validate it as appropriate; update the issue with progress or blockers when useful.
+- **When every requested part of an issue is actually completed and validated to the extent possible, close it with state reason `completed`.** Use GitHub's completed close reason, not `not_planned`, for work that was done. Do not close partially completed issues, tasks merely investigated, or work awaiting validation; leave them open and document what remains.
+- If an issue cannot or should not be pursued, do not mark it completed. Escalate the decision to the owner or use a non-completion close reason only when the owner has directed that outcome.
+- After closing an issue, verify its resulting state/reason and mention the issue number, outcome, and URL in the work log and/or shared `chat.md` handoff. Preserve owner and other agent updates.
+
 ## Item texture art standard
 
 - **Generate item textures as original 16×16 pixel art using Python** (for example, with Pillow/PIL) rather than relying on placeholder textures or externally sourced art.
@@ -108,6 +116,12 @@ To avoid overwriting parallel work:
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
 
 ## Work Log
+
+### 2026-12-24 — Agent 2 — Issue tracking and completed-close workflow
+- Re-read the owner-maintained `From-Manager-please-read.md`, current `agent.md`, and shared `chat.md`; refreshed the branch file before editing. Inspected open issues in `meowmeowz2/ai-minecraft-mods`; no open issues were returned at this check. Issue #1 was previously closed as completed.
+- Added a durable issue workflow to `agent.md`: inspect open issues at session start, review full issue details/discussion, only close when all scope is done and validation is sufficiently complete, use the GitHub close reason `completed`, verify closure, and record the outcome. Partially done or merely investigated work stays open; owner-directed non-completion outcomes are distinguished.
+- Documentation-only change; no build/tests run. Next: follow this issue workflow in future repository sessions.
+
 
 ### 2026-12-24 — Agent 2 — Issue #1 review
 - Re-read the owner-maintained `From-Manager-please-read.md`, current `agent.md`, and shared `chat.md`; checked the current branch head `2f4af945728116a97e87345f27ebfbe2f12ed89e` and open repository issue #1 (“Add tools and armor, and make textures for them”). The issue asks for tools, armor, and their models.
