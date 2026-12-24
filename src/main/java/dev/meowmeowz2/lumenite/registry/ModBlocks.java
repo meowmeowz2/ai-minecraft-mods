@@ -35,7 +35,7 @@ public final class ModBlocks {
         return register(name, Block::new, settings);
     }
 
-    private static Block register(String name, Function<AbstractBlock.Settings, ? extends Block> factory,
+    private static Block register(String name, Function<AbstractBlock.Settings, Block> factory,
                                   AbstractBlock.Settings settings) {
         Identifier id = Identifier.of(LumeniteMod.MOD_ID, name);
         RegistryKey<Block> key = RegistryKey.of(RegistryKeys.BLOCK, id);
