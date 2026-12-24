@@ -1,6 +1,13 @@
 {
   "item.lumenite.lumenite_shard": "Lumenite Shard",
   "item.lumenite.lumenite_ingot": "Lumenite Ingot",
+  "item.lumenite.lumenite_pickaxe": "Lumenite Pickaxe",
+  "item.lumenite.lumenite_shovel": "Lumenite Shovel",
+  "item.lumenite.lumenite_hoe": "Lumenite Hoe",
+  "item.lumenite.lumenite_helmet": "Lumenite Helmet",
+  "item.lumenite.lumenite_chestplate": "Lumenite Chestplate",
+  "item.lumenite.lumenite_leggings": "Lumenite Leggings",
+  "item.lumenite.lumenite_boots": "Lumenite Boots",
   "block.lumenite.lumenite_ore": "Lumenite Ore",
   "block.lumenite.deepslate_lumenite_ore": "Deepslate Lumenite Ore",
   "block.lumenite.lumenite_block": "Lumenite Block",

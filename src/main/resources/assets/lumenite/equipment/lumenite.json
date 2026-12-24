@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "lumenite:lumenite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "lumenite:lumenite"
+      }
+    ]
+  }
+}
