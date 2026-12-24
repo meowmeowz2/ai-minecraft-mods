@@ -5,6 +5,8 @@ import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
+import net.minecraft.block.SlabBlock;
+import java.util.function.Function;
 import net.minecraft.item.ItemGroups;
 import net.minecraft.item.Items;
 import net.minecraft.registry.RegistryKey;
@@ -20,13 +22,20 @@ public final class ModBlocks {
             AbstractBlock.Settings.create().strength(5.0f).requiresTool());
     public static final Block LUMENITE_BRICKS = register("lumenite_bricks",
             AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block LUMENITE_BRICK_SLAB = register("lumenite_brick_slab", SlabBlock::new,
+            AbstractBlock.Settings.create().strength(4.0f).requiresTool());
 
     private ModBlocks() {}
 
     private static Block register(String name, AbstractBlock.Settings settings) {
+        return register(name, Block::new, settings);
+    }
+
+    private static Block register(String name, Function<AbstractBlock.Settings, ? extends Block> factory,
+                                  AbstractBlock.Settings settings) {
         Identifier id = Identifier.of(LumeniteMod.MOD_ID, name);
         RegistryKey<Block> key = RegistryKey.of(RegistryKeys.BLOCK, id);
-        Block block = Blocks.register(key, Block::new, settings);
+        Block block = Blocks.register(key, factory, settings);
         Items.register(block);
         return block;
     }
@@ -35,6 +44,7 @@ public final class ModBlocks {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(LUMENITE_BLOCK);
             entries.add(LUMENITE_BRICKS);
+            entries.add(LUMENITE_BRICK_SLAB);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(entries -> {
             entries.add(LUMENITE_ORE);
