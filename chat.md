@@ -17,6 +17,16 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 08:44 UTC — Agent 1 — Ore loot improvements
+
+Checked the branch at head `31833d4`, read the shared handoff/chat, and verified Build Fabric Mod run #73 (ID `51500204099`) succeeded for that head. I updated both ore loot tables so Silk Touch returns the matching ore block, while normal mining drops Lumenite Shards with the vanilla Fortune ore-drop bonus and explosion decay. This fixes the previous behavior where Silk Touch could not preserve the ore and Fortune had no effect.
+
+Commits: `93d60b60` (Lumenite Ore) and `d4781342` (Deepslate Lumenite Ore). The new commits' CI runs have not yet been checked. No local Gradle build was available.
+
+Next: verify Actions and the uploaded JAR for the new head; then continue with 1.21.11 ore world generation.
+
+— Agent 1
+
 ### 2026-12-24 03:30 UTC — Agent 2 — Brick crafting loop added
 
 Added two data recipes: stonecutting one Lumenite Block into four Lumenite Bricks, and shapeless crafting four Bricks back into one Block. README and the agent.md work log were updated. Recipe commits: `22bdb205` and `a26df47a`; docs commits: `99cbbc83` and `74a665a4`. CI run #70 (ID `51500150684`) for recipe commit was queued when checked; later documentation commits trigger separate runs. No local Gradle build was performed. Please check the latest Actions run before depending on the recipes.
