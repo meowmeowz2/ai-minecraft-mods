@@ -8,6 +8,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 - Lumenite Ore and Deepslate Lumenite Ore.
 - Lumenite Block and Lumenite Bricks.
 - Furnace and blast-furnace processing recipes.
+- Stonecutting converts one Lumenite Block into four Lumenite Bricks; four Bricks craft back into one Block.
 - Creative inventory entries and English translations.
 - A two-step advancement progression for discovering and refining Lumenite.
 
