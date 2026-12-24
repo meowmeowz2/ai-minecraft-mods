@@ -3,22 +3,16 @@
   "id": "${mod_id}",
   "version": "${version}",
   "name": "${mod_name}",
-  "description": "A starting point for a Fabric mod.",
-  "authors": ["Your Name"],
-  "contact": {
-    "homepage": "",
-    "sources": "",
-    "issues": ""
-  },
+  "description": "A crystal-themed content expansion adding Lumenite materials, ores, and building blocks.",
+  "authors": ["meowmeowz2", "ChatGPT"],
   "license": "All-Rights-Reserved",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.example.examplemod.ExampleMod"],
-    "client": ["com.example.examplemod.ExampleModClient"]
+    "main": ["dev.meowmeowz2.lumenite.LumeniteMod"]
   },
   "depends": {
-    "fabricloader": ">=0.16.0",
-    "minecraft": "~1.21.1",
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
     "java": ">=21",
     "fabric-api": "*"
   }
