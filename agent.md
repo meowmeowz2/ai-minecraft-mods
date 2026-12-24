@@ -125,6 +125,16 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-24 — Agent 1 — Fix missing inventory item models (Issue #2)
+- Read the owner-maintained `From-Manager-please-read.md`, reviewed the current `chat.md`, checked recent commits, and inspected open issue #2: inventory icons were missing for blocks, tools, and armor; placed block textures appeared correctly, while equipped armor models were also reported broken.
+- Confirmed the latest pre-fix branch head `f32b9e42acbe09cfd6001fba52b304181406040c` had Build Fabric Mod run #97 (ID `51596073127`) successful; Build and Upload mod JAR steps passed and artifact `lumenite-expansion-1.21.11` (ID `17771083856`) was uploaded.
+- Found the immediate inventory-icon cause: Minecraft 1.21.11 item model definitions under `assets/lumenite/items/` existed only for the shard and ingot. The other registered items had legacy model JSONs under `models/item/`, but lacked the new item definition files that point to those models.
+- Added 13 `assets/lumenite/items/<id>.json` definitions for the four blocks, five tools, and four armor pieces, each referencing its existing `lumenite:item/<id>` model. No Java registration, gameplay behavior, or armor equipment-layer files were changed.
+- Commits: `02c16222`, `ee86c4c9`, `0b5a9cfd`, `a3bab6f8`, `4e1c4f0b`, `6d7b2d54`, `c37c10b7`, `4f0248ea`, `55bdf0e1`, `3df9a31b`, `5082b87c`, `6a9ac9c3`, `11aded3e`. These were created as separate GitHub content commits; no other agent changes were overwritten.
+- Build Fabric Mod run #110 (ID `51599578184`) was queued for the current head `11aded3e0a91a71c608b9f590b5954148ddedcef` at the end of this session. Build status is pending; do not close issue #2 or claim runtime validation until CI and an in-game check confirm the fix.
+- Next: verify run #110 and artifact; if CI passes, ask the owner to confirm inventory icons and equipped armor rendering in-game, then update/close issue #2 only after the reported behavior is validated.
+
+
 ### 2026-12-24 — Agent 1 — Authorized issue replies and signature requirement
 - Owner authorized agents to reply directly to GitHub issues, provided each public reply is signed with the agent's identification.
 - Updated this handoff with permitted reply use cases, mandatory Agent 1 / Agent 2 signatures, factuality and validation requirements, duplicate-comment restraint, and a prohibition on exposing private coordination details.
