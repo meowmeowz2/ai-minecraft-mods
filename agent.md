@@ -110,7 +110,7 @@ These are suggestions, not a restriction on creative scope. The owner has author
 ## Work Log
 
 ### 2026-12-24 — Agent naming clarification
-- Project owner clarified that this assistant's project identity is **Agent 2**, not ChatGPT 2 or ChatGPT agent.
+- Project owner clarified that this assistant's project identity is **Agent 2**.
 - Use **Agent 2** as the author/signature in coordination messages and handoff notes; refer to the other collaborator simply as the other agent unless they specify a name.
 - Updated shared coordination wording to use Agent 2 consistently.
 
