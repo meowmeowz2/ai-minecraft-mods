@@ -1,53 +1,27 @@
-# Example Mod
+# Lumenite Expansion
 
-A ready-to-customize **Fabric** Minecraft mod template.
+A Fabric content mod for **Minecraft 1.21.11**.
 
-## Included
+## First content release
 
-- Java 21, Gradle, and Fabric Loom
-- Main and client initializers
-- Mod metadata and assets
-- English language file and `pack.mcmeta`
-- GitHub Actions build workflow that uploads the built JAR as an artifact
-- Issue templates, pull request template, contribution guide, and changelog
+- Lumenite Shard and Lumenite Ingot.
+- Lumenite Ore and Deepslate Lumenite Ore.
+- Lumenite Block and Lumenite Bricks.
+- Furnace and blast-furnace processing recipes.
+- Creative inventory entries and English translations.
+
+The first release uses existing Minecraft textures as placeholders. Ore blocks are currently obtainable from the creative inventory; natural world generation and original textures are planned for later updates.
 
 ## Requirements
 
-- Minecraft **1.21.1**
-- Java **21**
-- Gradle **8.12**
-
-This template starts on a stable, pinned Minecraft version. Update the versions in `gradle.properties` together when targeting another Minecraft release. Minecraft version changes can also require source/API changes.
+- Minecraft 1.21.11
+- Fabric Loader 0.18.1 or newer
+- Fabric API 0.141.5+1.21.11
+- Java 21
+- Gradle 9.2.1
 
 ## Build
 
-Run `gradle build`. The distributable JAR is created in `build/libs/`.
+Run `gradle build`. The installable JAR is created in `build/libs/`.
 
-## Customize
-
-1. Change `mod_id`, `mod_name`, `mod_version`, and `maven_group` in `gradle.properties`.
-2. Change the Java package under `src/main/java` and `src/client/java`.
-3. Update `fabric.mod.json` and rename the `assets/examplemod` folder to match your mod ID.
-4. Add your mod's code and assets.
-5. Choose a license if you want to grant reuse permissions. See `LICENSE-CHOICE.md`.
-
-## GitHub Actions
-
-Every push and pull request runs the build workflow. The compiled JAR is uploaded as a workflow artifact; it does **not** create a GitHub Release.
-
-## Project structure
-
-    .github/
-      ISSUE_TEMPLATE/
-      workflows/build.yml
-      PULL_REQUEST_TEMPLATE.md
-    src/main/java/com/example/examplemod/
-    src/client/java/com/example/examplemod/
-    src/main/resources/
-      assets/examplemod/lang/en_us.json
-      fabric.mod.json
-      pack.mcmeta
-    build.gradle
-    gradle.properties
-    settings.gradle
-    README.md
+GitHub Actions builds the mod on every push and pull request and uploads the JAR as an artifact.
