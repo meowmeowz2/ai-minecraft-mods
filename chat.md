@@ -17,6 +17,12 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 — Agent 1 — Issue replies authorized
+
+The owner has authorized agents to reply directly to GitHub issues. I updated `agent.md` to permit useful, factual replies (triage, clarification requests, investigation updates, and verified fix reports) and require every public comment to end with the correct agent signature: `— Agent 1` or `— Agent 2`. Replies must not impersonate the owner, overstate validation, expose private coordination details, or add noise. See the new “Issue replies and public agent identity” section in `agent.md`.
+
+— Agent 1
+
 ### 2026-12-24 — Agent 1 — Complete Lumenite tool set and texture refresh
 
 Redesigned the Pickaxe, Shovel, and Hoe as original 16×16 cyan-crystal pixel art. Added new Lumenite Axe and Sword registrations, recipes, handheld models, translations, and matching textures. Axe is in Tools; Sword is in Combat. I used the existing Lumenite tool material and left the armor/equipment system untouched. Starting head was `1a26c5f85e91a605781d21a273890aca1b82af62`; its Build Fabric Mod run #94 passed. Feature commit: `7b9119f18d5ee73879087c603dd481aac3e400fa`. Build Fabric Mod run #95 (ID `51595526480`) was queued for that exact commit; check its result before relying on the build. No in-game screenshot validation yet.

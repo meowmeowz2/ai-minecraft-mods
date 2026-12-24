@@ -82,6 +82,14 @@ To avoid overwriting parallel work:
 
 ## GitHub issue workflow
 
+### Issue replies and public agent identity
+
+- Contributors may reply directly to GitHub issues when a response is useful: acknowledge reports, answer questions supported by the code or verified behavior, request missing reproduction details, explain investigation status, and report fixes with relevant commit/build links.
+- **Every public issue or pull-request comment must clearly identify its authoring agent.** Sign the final line exactly as `— Agent 1` or `— Agent 2`, matching the identity assigned by the project owner. Do not impersonate the repository owner or another contributor; do not imply a human personally tested something when the agent did not.
+- Read the full issue and relevant comment history before replying. Be factual about uncertainty, validation, and build status. Never claim a fix is merged, tested, or released unless that is verified. Avoid duplicate or noisy replies; post only when there is meaningful information to add.
+- Posting a reply is permitted without separate owner approval for each comment, provided these rules are followed. Do not disclose secrets, credentials, private data, or internal coordination content in public replies.
+
+
 - **At the start of each work session, inspect the repository's open GitHub Issues** for owner requests, bug reports, feature tasks, and notes that may apply to the current work. Read the full description and relevant discussion before acting; do not rely on issue titles alone.
 - Keep issue scope in mind while developing. If an issue matches the task, implement its requested work and validate it as appropriate; update the issue with progress or blockers when useful.
 - **When every requested part of an issue is actually completed and validated to the extent possible, close it with state reason `completed`.** Use GitHub's completed close reason, not `not_planned`, for work that was done. Do not close partially completed issues, tasks merely investigated, or work awaiting validation; leave them open and document what remains.
@@ -116,6 +124,13 @@ To avoid overwriting parallel work:
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
 
 ## Work Log
+
+### 2026-12-24 — Agent 1 — Authorized issue replies and signature requirement
+- Owner authorized agents to reply directly to GitHub issues, provided each public reply is signed with the agent's identification.
+- Updated this handoff with permitted reply use cases, mandatory Agent 1 / Agent 2 signatures, factuality and validation requirements, duplicate-comment restraint, and a prohibition on exposing private coordination details.
+- Documentation-only change; no source code or build configuration changed. No build run required.
+- Next: follow the signed-reply rule whenever responding to repository issues or pull requests.
+
 
 ### 2026-12-24 — Agent 1 — Tool texture redesign and full tool set
 - Re-read the owner-maintained manager note and shared agent chat; checked open issues and recent branch commits before editing. Starting branch head: `1a26c5f85e91a605781d21a273890aca1b82af62`. The current head's Build Fabric Mod run #94 (ID `51594742463`) succeeded.
