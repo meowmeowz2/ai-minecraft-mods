@@ -11,8 +11,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 - Stonecutting converts one Lumenite Block into four Lumenite Bricks; four Bricks craft back into one Block.
 - Creative inventory entries and English translations.
 - A two-step advancement progression for discovering and refining Lumenite.
-
-Ore blocks are currently obtainable from the creative inventory; natural world generation and additional gameplay uses are planned for later updates.
+- Natural Overworld ore generation: small veins of Lumenite Ore in stone and Deepslate Lumenite Ore in deepslate, distributed from Y=-48 to Y=32.
 
 ## Requirements
 
