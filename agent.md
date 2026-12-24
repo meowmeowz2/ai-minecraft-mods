@@ -77,6 +77,14 @@ To avoid overwriting parallel work:
 7. Do not report a build as passing until the current commit's GitHub Actions run has actually succeeded.
 8. **At the end of every work session on the mod, append a dated entry to the Work Log below.** Record what you inspected, changed or attempted, commit SHA(s), build/CI status (including run ID or link when available), unresolved issues, and the next recommended action. If no code changes were made, still record the investigation and findings. Keep entries concise, newest first, and never delete another agent's entries.
 
+## Item texture art standard
+
+- **Generate item textures as original 16×16 pixel art using Python** (for example, with Pillow/PIL) rather than relying on placeholder textures or externally sourced art.
+- Save generated textures as PNGs in the correct asset location, normally `src/main/resources/assets/lumenite/textures/item/<item_id>.png`; ensure the file is exactly 16×16 pixels and uses crisp pixel edges (no smoothing/antialiasing).
+- Design each texture to read clearly at Minecraft's native scale. Use a coherent Lumenite-themed palette and transparent backgrounds where appropriate.
+- When creating items, generate their corresponding texture alongside the item model and registration/resources. Check that model texture references point to the generated PNG.
+- Validate image dimensions, transparency, and resource paths before building. Python-generated art should be original and tailored to the item's silhouette/material.
+
 ## Working standards
 
 - Keep all code compatible with Minecraft 1.21.11 and Fabric APIs for that version.
@@ -100,6 +108,13 @@ To avoid overwriting parallel work:
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
 
 ## Work Log
+
+### 2026-12-23 — Python-generated 16×16 item pixel art standard
+- Owner requested that contributors use Python to generate 16×16 pixel-art textures for items.
+- Added a durable item-texture standard covering Python/Pillow generation, exact dimensions, crisp pixels, Lumenite palette, asset paths, and model-reference validation.
+- No mod source or texture assets changed in this documentation-only update; no build run.
+- Next: apply this standard when creating or replacing item textures.
+
 
 ### 2026-12-23 — Shared-agent logging requirement
 - Owner requested that this file be updated with notes whenever an agent works on the mod.
