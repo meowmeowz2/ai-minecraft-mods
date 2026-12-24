@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.9.2'
+    id 'fabric-loom' version '1.14.10'
     id 'maven-publish'
 }
 
@@ -12,7 +12,6 @@ base {
 
 loom {
     splitEnvironmentSourceSets()
-
     mods {
         "${project.mod_id}" {
             sourceSet sourceSets.main
@@ -32,18 +31,12 @@ processResources {
     inputs.property "version", project.version
     inputs.property "mod_id", project.mod_id
     inputs.property "mod_name", project.mod_name
-
     filesMatching("fabric.mod.json") {
-        expand(
-            "version": project.version,
-            "mod_id": project.mod_id,
-            "mod_name": project.mod_name
-        )
+        expand("version": project.version, "mod_id": project.mod_id, "mod_name": project.mod_name)
     }
 }
 
 def javaVersion = JavaVersion.toVersion(project.java_version)
-
 tasks.withType(JavaCompile).configureEach {
     options.encoding = "UTF-8"
     options.release = javaVersion.majorVersion.toInteger()
