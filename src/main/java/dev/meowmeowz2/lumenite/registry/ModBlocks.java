@@ -6,6 +6,7 @@ import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.SlabBlock;
+import net.minecraft.block.StairsBlock;
 import java.util.function.Function;
 import net.minecraft.item.ItemGroups;
 import net.minecraft.item.Items;
@@ -23,6 +24,9 @@ public final class ModBlocks {
     public static final Block LUMENITE_BRICKS = register("lumenite_bricks",
             AbstractBlock.Settings.create().strength(4.0f).requiresTool());
     public static final Block LUMENITE_BRICK_SLAB = register("lumenite_brick_slab", SlabBlock::new,
+            AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block LUMENITE_BRICK_STAIRS = register("lumenite_brick_stairs",
+            settings -> new StairsBlock(LUMENITE_BRICKS.getDefaultState(), settings),
             AbstractBlock.Settings.create().strength(4.0f).requiresTool());
 
     private ModBlocks() {}
@@ -45,6 +49,7 @@ public final class ModBlocks {
             entries.add(LUMENITE_BLOCK);
             entries.add(LUMENITE_BRICKS);
             entries.add(LUMENITE_BRICK_SLAB);
+            entries.add(LUMENITE_BRICK_STAIRS);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(entries -> {
             entries.add(LUMENITE_ORE);
