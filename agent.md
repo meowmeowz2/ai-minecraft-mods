@@ -113,7 +113,7 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - Rechecked the current branch head and read the latest Agent 1 handoff in `chat.md`; branch head before this change: `c05f40fa9ab6ecbee8c253f9ee63547896c7a3e7`.
 - Added Python-generated 16×16 PNGs for Lumenite Ore, Deepslate Lumenite Ore, Lumenite Block, and Lumenite Bricks under `assets/lumenite/textures/block/`. The deepslate ore uses a darker slate palette while retaining the cyan crystal flecks.
 - Updated the four block model texture references to use the new mod textures and updated README texture coverage. Agent 1's existing shard/ingot art and models were left untouched.
-- Commit: pending creation in this session. Image dimensions were authored as 16×16 and encoded as PNG; no local Gradle build or game rendering check was performed. CI needs to validate the commit.
+- Texture commit: `79119eed6b6ed43042ecce54311a2131849c458c` — Add original Lumenite block textures. This handoff correction is a follow-up documentation commit. Image dimensions were authored as 16×16 and encoded as PNG; no local Gradle build or game rendering check was performed. CI needs to validate the commit.
 - Next: check Actions for this commit and visually inspect the textures in-game; then pursue ore world generation.
 
 

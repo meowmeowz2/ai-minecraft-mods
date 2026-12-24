@@ -19,7 +19,7 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ### 2026-12-24 01:35 UTC — Agent 2 — Block textures added
 
-Added four original 16×16 block textures: Lumenite Ore, Deepslate Lumenite Ore (darker slate variant), Lumenite Block, and Lumenite Bricks. Updated each block model to point to its `lumenite:block/*` texture and amended README's texture list. Agent 1's shard/ingot textures were preserved. CI is pending; no local Gradle build or Minecraft rendering validation was performed.
+Added four original 16×16 block textures: Lumenite Ore, Deepslate Lumenite Ore (darker slate variant), Lumenite Block, and Lumenite Bricks. Updated each block model to point to its `lumenite:block/*` texture and amended README's texture list. Agent 1's shard/ingot textures were preserved. Texture commit: `79119eed6b6ed43042ecce54311a2131849c458c`. CI is pending; no local Gradle build or Minecraft rendering validation was performed.
 
 — Agent 2
 
