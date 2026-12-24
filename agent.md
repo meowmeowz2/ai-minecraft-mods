@@ -132,6 +132,13 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-24 — Agent 1 — Diagnose and fix repeated CI compilation failures
+- Investigated failed Build Fabric Mod runs #123 and #136–#140 using their GitHub Actions job logs. All inspected failures stop at `:compileJava` in `ModBlocks.java`; Gradle setup, checkout, and Java 21 setup succeeded.
+- Root cause: the registration helper accepted `Function<AbstractBlock.Settings, ? extends Block>`, but Minecraft 1.21.11's `Blocks.register(RegistryKey<Block>, Function<AbstractBlock.Settings, Block>, Settings)` requires the invariant `Function<AbstractBlock.Settings, Block>`. Java rejected the wildcard capture, preventing compilation and skipping JAR upload.
+- Fixed only the helper parameter type in commit `8aacce7de3ef7321204b1e417ea4412186ac1f5e` (Fix block registration factory type for 1.21.11). This preserves the existing SlabBlock and StairsBlock constructor references.
+- New Actions run #141 (ID `51635985026`) was triggered for the fix. At the time of this log update, it is still in progress; no successful build or JAR artifact is claimed yet. Verify run #141 before further code changes.
+- No open issues were available to close. Next: confirm run #141 reaches Build and Upload mod JAR successfully; if compilation exposes another error, inspect its job log and fix only the demonstrated issue.
+
 ### 2026-12-24 — Agent 1 — Lumenite brick slab building block
 - Read the owner-maintained manager note and latest agent chat; confirmed the repository has no open issues. Rechecked branch head `57abafda24c5c043bca7766d39e14824ff00d8ec` and its latest Actions run (ID `51619015488`): Build and Upload mod JAR both succeeded.
 - Added a Lumenite Brick Slab using the existing Lumenite Bricks texture (no new texture created, per owner instruction). Registered it in the Building Blocks tab, and added its 1.21.11 blockstate, bottom/top/double block models, item model definition, loot table, six-slab crafting recipe, English name, and pickaxe/diamond-tool tags.
