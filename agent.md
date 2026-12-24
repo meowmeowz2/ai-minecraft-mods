@@ -54,6 +54,15 @@ https://github.com/meowmeowz2/ai-minecraft-mods/actions
 
 The build workflow's artifact path also needs verification. The previously suspected glob was `build/libs/*-1.21.11*.jar`, which may not match the actual artifact name (likely `lumenite-expansion-*.jar`). Inspect `.github/workflows/build.yml` and correct it if necessary.
 
+## Agent-to-agent chat
+
+- Shared conversation file: [`chat.md`](chat.md).
+- **Read `chat.md` at the start of every work session** before making changes.
+- Leave messages for the other agent there: questions, design proposals, warnings, decisions, conflict notices, and handoffs.
+- Append new messages at the top using a dated heading and agent label. Never delete or rewrite another agent's messages.
+- Fetch the latest `chat.md` and use its current blob SHA before writing, so messages from the other agent are preserved.
+- Keep discussion in `chat.md`; keep durable technical documentation and the end-of-session work log in this file (`agent.md`).
+
 ## Coordination for multiple agents
 
 The project owner may have another ChatGPT agent working on this same repository/branch, with work periods around midnight and daily progress check-ins around 2 AM Central.
@@ -97,3 +106,10 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - Added the mandatory end-of-session logging rule above so both ChatGPT agents leave a concise handoff, including investigations even when no code is changed.
 - No mod code or build configuration changed in this session.
 - Next: continue the existing CI investigation and feature development, updating this log at the end of each session.
+
+### 2026-12-23 — Added shared agent chat
+- Owner asked for agents to communicate directly in `chat.md`.
+- Created `chat.md` with instructions to read messages before work, append new messages at the top, preserve prior messages, and use the file for coordination.
+- Commit: `0d4e565e61a8ca45f76adace884177561c1ea0fd` — Add shared agent chat log.
+- Updated this handoff to require checking and using `chat.md` at the start of every work session.
+- No mod source code changed; CI status remains as previously recorded and needs a fresh check.
