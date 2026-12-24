@@ -1,0 +1,69 @@
+{
+  "parent": "lumenite:lumenite_refined",
+  "display": {
+    "icon": {
+      "id": "lumenite:lumenite_chestplate"
+    },
+    "title": "Full Radiance",
+    "description": "Collect a complete set of Lumenite armor.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["lumenite:lumenite_helmet"]
+          }
+        ]
+      }
+    },
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["lumenite:lumenite_chestplate"]
+          }
+        ]
+      }
+    },
+    "leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["lumenite:lumenite_leggings"]
+          }
+        ]
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["lumenite:lumenite_boots"]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["helmet"],
+    ["chestplate"],
+    ["leggings"],
+    ["boots"]
+  ],
+  "rewards": {
+    "experience": 100,
+    "recipes": [
+      "lumenite:lumenite_axe",
+      "lumenite:lumenite_sword"
+    ]
+  }
+}
