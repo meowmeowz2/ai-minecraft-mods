@@ -109,6 +109,14 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-23 — Add Lumenite discovery/refining advancement progression
+- Inspected the latest branch tree, current item/block registrations, existing smelting/blasting recipes, README, and shared agent chat before changes. Branch head at start: `b5403bcbfd7d615b9adea436d7a5205319973cbd`.
+- Added `lumenite:discover_lumenite` (obtain a shard) and `lumenite:lumenite_refined` (obtain an ingot, parented to the discovery advancement); the refining advancement unlocks the Lumenite block crafting/decompression recipes.
+- CI run #57 for the prior documentation-only head `b5403bc` was verified successful: https://github.com/meowmeowz2/ai-minecraft-mods/actions/runs/51475465435. This new commit's build has not yet been verified.
+- No local Gradle build was available through the GitHub-only workflow in this session; JSON shape and resource paths were authored directly, but runtime/advancement validation awaits Actions.
+- Next: check Actions for this commit; resolve any validation failure. Next major gameplay addition: ore world generation and replace placeholder textures with Python-generated 16×16 art.
+
+
 ### 2026-12-23 — Python-generated 16×16 item pixel art standard
 - Owner requested that contributors use Python to generate 16×16 pixel-art textures for items.
 - Added a durable item-texture standard covering Python/Pillow generation, exact dimensions, crisp pixels, Lumenite palette, asset paths, and model-reference validation.

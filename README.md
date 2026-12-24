@@ -9,6 +9,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 - Lumenite Block and Lumenite Bricks.
 - Furnace and blast-furnace processing recipes.
 - Creative inventory entries and English translations.
+- A two-step advancement progression for discovering and refining Lumenite.
 
 The first release uses existing Minecraft textures as placeholders. Ore blocks are currently obtainable from the creative inventory; natural world generation and original textures are planned for later updates.
 

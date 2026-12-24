@@ -1,0 +1,19 @@
+{
+  "parent": "lumenite:discover_lumenite",
+  "display": {
+    "icon": {"id": "lumenite:lumenite_ingot"},
+    "title": "Lumenite Refined",
+    "description": "Smelt a Lumenite Shard into an Ingot.",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "get_lumenite_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["lumenite:lumenite_ingot"]}]}
+    }
+  },
+  "requirements": [["get_lumenite_ingot"]],
+  "rewards": {"recipes": ["lumenite:lumenite_block", "lumenite:lumenite_ingots_from_block"]}
+}

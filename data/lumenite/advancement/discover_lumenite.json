@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {"id": "lumenite:lumenite_shard"},
+    "title": "A Glimmer Below",
+    "description": "Obtain your first Lumenite Shard.",
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "get_lumenite_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["lumenite:lumenite_shard"]}]}
+    }
+  },
+  "requirements": [["get_lumenite_shard"]]
+}
