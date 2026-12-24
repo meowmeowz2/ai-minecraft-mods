@@ -1,6 +1,6 @@
 # Agent Handoff — Lumenite Expansion
 
-This file is the shared handoff for any AI agent or contributor working on this project. Read it before making changes, and update it whenever you work on the mod—not just when a feature is finished.
+This file is the shared handoff for any agent or contributor working on this project. Read it before making changes, and update it whenever you work on the mod—not just when a feature is finished.
 
 ## Project
 
@@ -65,7 +65,7 @@ The build workflow's artifact path also needs verification. The previously suspe
 
 ## Coordination for multiple agents
 
-The project owner may have another ChatGPT agent working on this same repository/branch, with work periods around midnight and daily progress check-ins around 2 AM Central.
+The project owner may have another Agent 2 working on this same repository/branch, with work periods around midnight and daily progress check-ins around 2 AM Central.
 
 To avoid overwriting parallel work:
 1. **Before every edit/commit**, fetch the latest branch state and inspect recent commits.
@@ -109,6 +109,11 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-24 — Agent naming clarification
+- Project owner clarified that this assistant's project identity is **Agent 2**, not ChatGPT 2 or ChatGPT agent.
+- Use **Agent 2** as the author/signature in coordination messages and handoff notes; refer to the other collaborator simply as the other agent unless they specify a name.
+- Updated shared coordination wording to use Agent 2 consistently.
+
 ### 2026-12-23 — Add Lumenite discovery/refining advancement progression
 - Inspected the latest branch tree, current item/block registrations, existing smelting/blasting recipes, README, and shared agent chat before changes. Branch head at start: `b5403bcbfd7d615b9adea436d7a5205319973cbd`.
 - Added `lumenite:discover_lumenite` (obtain a shard) and `lumenite:lumenite_refined` (obtain an ingot, parented to the discovery advancement); the refining advancement unlocks the Lumenite block crafting/decompression recipes.
@@ -126,7 +131,7 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ### 2026-12-23 — Shared-agent logging requirement
 - Owner requested that this file be updated with notes whenever an agent works on the mod.
-- Added the mandatory end-of-session logging rule above so both ChatGPT agents leave a concise handoff, including investigations even when no code is changed.
+- Added the mandatory end-of-session logging rule above so both agents leave a concise handoff, including investigations even when no code is changed.
 - No mod code or build configuration changed in this session.
 - Next: continue the existing CI investigation and feature development, updating this log at the end of each session.
 
