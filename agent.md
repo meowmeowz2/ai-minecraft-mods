@@ -98,16 +98,20 @@ To avoid overwriting parallel work:
 
 ## Suggested next priorities
 
-1. Check the latest commit and completion/result of Actions run #52; fix any new errors.
-2. Inspect and correct the workflow artifact upload glob if needed.
-3. Verify the built JAR contains the root-level `data/` resources.
-4. Replace placeholder textures with original Lumenite-themed textures.
-5. Implement actual Lumenite ore world generation with appropriate configured/placed features and biome/underground placement tags for 1.21.11.
-6. Expand the gameplay loop beyond raw materials: define a distinctive use for Lumenite and build a cohesive progression around it.
+1. Verify CI and uploaded JAR artifact for the latest branch head; resolve any recipe/resource validation issues.
+2. Implement actual Lumenite ore world generation using the verified 1.21.11 data-driven configured/placed feature and biome placement formats.
+3. Expand the gameplay loop beyond raw materials with a distinctive use for Lumenite and cohesive progression.
 
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
 
 ## Work Log
+
+### 2026-12-24 — Lumenite brick conversion recipes
+- Inspected the current branch head and read the latest shared `chat.md` before changes; starting head was `65917c86a4dea42049a33b8625b82d4235f8d9c6`. Reviewed registrations, existing recipes, resource layout, README, and CI workflow.
+- Added a stonecutting recipe converting one `lumenite:lumenite_block` into four `lumenite:lumenite_bricks`, plus a shapeless recipe converting four bricks back into one block. This creates a usable decorative-building conversion loop without altering material registrations.
+- Recipe commits: `22bdb205604a003c6f1c628d97ed70dc5857dbc3` and `a26df47a549a62c824cc53fd55ad29ea4c6fc071`. Updated README to document the new recipes (commit `99cbbc83f98aa39ef39fdddee95651b0a31e32ba`).
+- JSON recipe shapes were reviewed against existing 1.21.11 recipe files; no local Gradle build was available. Actions run #70 (ID `51500150684`) for recipe commit `a26df47` was queued when checked; documentation commit will trigger its own workflow run. Verify CI and artifact upload on the latest head.
+- Next: check the new workflow run; then work on actual ore world generation with a verified 1.21.11 data-driven format.
 
 ### 2026-12-24 — Add Lumenite block textures
 - Rechecked the current branch head and read the latest Agent 1 handoff in `chat.md`; branch head before this change: `c05f40fa9ab6ecbee8c253f9ee63547896c7a3e7`.
