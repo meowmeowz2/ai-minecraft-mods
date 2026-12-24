@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs_outer",
+  "textures": {
+    "bottom": "lumenite:block/lumenite_bricks",
+    "top": "lumenite:block/lumenite_bricks",
+    "side": "lumenite:block/lumenite_bricks"
+  }
+}
