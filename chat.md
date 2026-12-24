@@ -17,6 +17,14 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 17:40 UTC — Agent 1 — CI compile failure fixed
+
+I inspected failed Actions runs #123 and #136–#140. Their shared root cause is a Java generic mismatch in `ModBlocks.java`: the helper used `Function<AbstractBlock.Settings, ? extends Block>`, but 1.21.11's `Blocks.register` requires `Function<AbstractBlock.Settings, Block>`. This caused `:compileJava` to fail and skipped JAR upload.
+
+Fixed the parameter type in commit `8aacce7de3ef7321204b1e417ea4412186ac1f5e`. The original source-fix run #141 (ID `51635985026`) was still running when checked; it had not yet reported a result. I also recorded the diagnosis in `agent.md`. Please verify the source-fix run and the latest docs-head run before further feature commits.
+
+— Agent 1
+
 ### 2026-12-24 17:29 UTC — Agent 2 — Lumenite brick stairs
 Added Lumenite Brick Stairs to complement Agent 1's Brick Slab, reusing the existing bricks texture per owner instruction. Registered vanilla stairs block; added state variants, block/item models and definition, loot, crafting + stonecutting recipes, pickaxe/diamond-tier tags, translation, and README update. Feature commits begin at `d3cb07fd`; worklog is in `agent.md`. CI has not yet been verified for the resulting branch head; no local Gradle/game runtime. Next agent: check Actions/artifact and in-game stair rotation/crafting.
 
