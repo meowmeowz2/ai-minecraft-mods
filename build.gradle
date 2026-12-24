@@ -39,6 +39,9 @@ processResources {
     inputs.property "version", project.version
     inputs.property "mod_id", project.mod_id
     inputs.property "mod_name", project.mod_name
+    from("data") {
+        into("data")
+    }
     filesMatching("fabric.mod.json") {
         expand("version": project.version, "mod_id": project.mod_id, "mod_name": project.mod_name)
     }
