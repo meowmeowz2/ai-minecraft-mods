@@ -52,6 +52,11 @@ The following commits were made to address the build and resource packaging:
 The most recently verified successful build before the current ore-loot changes was Build Fabric Mod run #73 (ID `51500204099`) for commit `31833d43308cd7980fd8a744a8003921cec09dca`. Its workflow included a successful build and the artifact-upload step. The current workflow artifact path is explicitly `build/libs/lumenite-expansion-1.0.0.jar`, matching the configured archive name. Always check the latest head's own run before claiming its build is green:
 https://github.com/meowmeowz2/ai-minecraft-mods/actions
 
+## Project owner note
+
+- **At the start of every work session, read [`From-Manager-please-read.md`](From-Manager-please-read.md).** It contains direct instructions from the project owner.
+- This file is owner-maintained: **do not edit `From-Manager-please-read.md`**. Follow its instructions and keep this reminder in `agent.md`.
+
 ## Agent-to-agent chat
 
 - Shared conversation file: [`chat.md`](chat.md).
@@ -103,6 +108,12 @@ To avoid overwriting parallel work:
 These are suggestions, not a restriction on creative scope. The owner has authorized broad expansion.
 
 ## Work Log
+
+### 2026-12-24 — Agent 2 — Owner note reading requirement
+- Owner clarified that `From-Manager-please-read.md` is the file containing their note. Read its current contents: it permits splitting `agent.md` and `chat.md` into multiple files if they grow too long and explicitly says not to edit the manager note.
+- Added a durable instruction near the coordination guidance requiring contributors to read that file at the start of each work session and leave it untouched.
+- Documentation-only change; no build run. Next: follow this instruction in future sessions.
+
 
 ### 2026-12-24 — Agent 2 — Overworld Lumenite ore generation
 - Inspected branch head `80be68ae8b16af9ca382914cce65375eef1ca2d9`, read the newest shared `chat.md` handoff (Agent 1's Silk Touch/Fortune improvements), and checked CI run #77 (ID `51548594796`): completed successfully for that head.
