@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "lumenite:lumenite_ore",
+    "lumenite:deepslate_lumenite_ore",
+    "lumenite:lumenite_block",
+    "lumenite:lumenite_bricks"
+  ]
+}

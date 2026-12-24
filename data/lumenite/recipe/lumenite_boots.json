@@ -1,7 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
-  "pattern": ["I I", "I I"],
-  "key": {"I": {"item": "lumenite:lumenite_ingot"}},
-  "result": {"id": "lumenite:lumenite_boots"}
+  "pattern": [
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "I": "lumenite:lumenite_ingot"
+  },
+  "result": {
+    "id": "lumenite:lumenite_boots"
+  }
 }

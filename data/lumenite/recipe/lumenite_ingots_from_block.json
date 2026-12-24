@@ -1,1 +1,11 @@
-{"type":"minecraft:crafting_shapeless","category":"misc","ingredients":[{"item":"lumenite:lumenite_block"}],"result":{"id":"lumenite:lumenite_ingot","count":9}}
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lumenite:lumenite_block"
+  ],
+  "result": {
+    "id": "lumenite:lumenite_ingot",
+    "count": 9
+  }
+}

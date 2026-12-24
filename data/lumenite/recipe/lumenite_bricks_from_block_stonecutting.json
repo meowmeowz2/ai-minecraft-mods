@@ -1,1 +1,8 @@
-{"type":"minecraft:stonecutting","ingredient":{"item":"lumenite:lumenite_block"},"result":{"id":"lumenite:lumenite_bricks","count":4}}
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "lumenite:lumenite_block",
+  "result": {
+    "id": "lumenite:lumenite_bricks",
+    "count": 4
+  }
+}

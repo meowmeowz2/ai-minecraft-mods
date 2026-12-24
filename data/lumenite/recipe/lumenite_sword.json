@@ -1,10 +1,16 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
-  "pattern": ["I", "I", "S"],
+  "pattern": [
+    "I",
+    "I",
+    "S"
+  ],
   "key": {
-    "I": {"item": "lumenite:lumenite_ingot"},
-    "S": {"item": "minecraft:stick"}
+    "I": "lumenite:lumenite_ingot",
+    "S": "minecraft:stick"
   },
-  "result": {"id": "lumenite:lumenite_sword"}
+  "result": {
+    "id": "lumenite:lumenite_sword"
+  }
 }

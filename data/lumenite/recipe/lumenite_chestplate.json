@@ -1,7 +1,15 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
-  "pattern": ["I I", "III", "III"],
-  "key": {"I": {"item": "lumenite:lumenite_ingot"}},
-  "result": {"id": "lumenite:lumenite_chestplate"}
+  "pattern": [
+    "I I",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": "lumenite:lumenite_ingot"
+  },
+  "result": {
+    "id": "lumenite:lumenite_chestplate"
+  }
 }

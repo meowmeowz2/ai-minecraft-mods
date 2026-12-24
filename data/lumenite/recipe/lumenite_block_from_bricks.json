@@ -1,1 +1,13 @@
-{"type":"minecraft:crafting_shapeless","category":"building","ingredients":[{"item":"lumenite:lumenite_bricks"},{"item":"lumenite:lumenite_bricks"},{"item":"lumenite:lumenite_bricks"},{"item":"lumenite:lumenite_bricks"}],"result":{"id":"lumenite:lumenite_block"}}
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lumenite:lumenite_bricks",
+    "lumenite:lumenite_bricks",
+    "lumenite:lumenite_bricks",
+    "lumenite:lumenite_bricks"
+  ],
+  "result": {
+    "id": "lumenite:lumenite_block"
+  }
+}
