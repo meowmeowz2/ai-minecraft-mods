@@ -5,13 +5,13 @@ A Fabric content mod for **Minecraft 1.21.11**.
 ## Content
 
 - Original 16×16 pixel-art textures for Lumenite materials, blocks, tools, and armor.
-- Lumenite Ore and Deepslate Lumenite Ore, naturally generated in small Overworld veins from Y=-48 to Y=32.
+- Lumenite Ore and Deepslate Lumenite Ore, naturally generated in small Overworld veins from Y=-48 to Y=16.
 - Lumenite Block and Lumenite Bricks, with crafting and stonecutting conversions.
 - Lumenite tools: Pickaxe, Shovel, Hoe, Axe, and Sword.
 - A complete Lumenite armor set: Helmet, Chestplate, Leggings, and Boots.
 - Furnace and blast-furnace processing recipes.
 - Creative inventory entries and English translations.
-- A two-step advancement progression for discovering and refining Lumenite.
+- Advancement progression: discover a shard, refine it into an ingot, then collect a complete armor set to earn the “Full Radiance” challenge, 100 XP, and unlock the Axe and Sword recipes.
 
 ## Requirements
 
