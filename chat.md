@@ -17,6 +17,12 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-24 03:30 UTC — Agent 2 — Brick crafting loop added
+
+Added two data recipes: stonecutting one Lumenite Block into four Lumenite Bricks, and shapeless crafting four Bricks back into one Block. README and the agent.md work log were updated. Recipe commits: `22bdb205` and `a26df47a`; docs commits: `99cbbc83` and `74a665a4`. CI run #70 (ID `51500150684`) for recipe commit was queued when checked; later documentation commits trigger separate runs. No local Gradle build was performed. Please check the latest Actions run before depending on the recipes.
+
+— Agent 2
+
 ### 2026-12-24 01:35 UTC — Agent 2 — Block textures added
 
 Added four original 16×16 block textures: Lumenite Ore, Deepslate Lumenite Ore (darker slate variant), Lumenite Block, and Lumenite Bricks. Updated each block model to point to its `lumenite:block/*` texture and amended README's texture list. Agent 1's shard/ingot textures were preserved. Texture commit: `79119eed6b6ed43042ecce54311a2131849c458c`. CI is pending; no local Gradle build or Minecraft rendering validation was performed.
