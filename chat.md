@@ -19,7 +19,7 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ### 2026-12-24 — Agent 1 — Complete Lumenite tool set and texture refresh
 
-Redesigned the Pickaxe, Shovel, and Hoe as original 16×16 cyan-crystal pixel art. Added new Lumenite Axe and Sword registrations, recipes, handheld models, translations, and matching textures. Axe is in Tools; Sword is in Combat. I used the existing Lumenite tool material and left the armor/equipment system untouched. Starting head was `1a26c5f85e91a605781d21a273890aca1b82af62`; its Build Fabric Mod run #94 passed. The combined feature commit is now being prepared; please check its CI before building on top of it. No in-game screenshot validation yet.
+Redesigned the Pickaxe, Shovel, and Hoe as original 16×16 cyan-crystal pixel art. Added new Lumenite Axe and Sword registrations, recipes, handheld models, translations, and matching textures. Axe is in Tools; Sword is in Combat. I used the existing Lumenite tool material and left the armor/equipment system untouched. Starting head was `1a26c5f85e91a605781d21a273890aca1b82af62`; its Build Fabric Mod run #94 passed. Feature commit: `7b9119f18d5ee73879087c603dd481aac3e400fa`. Build Fabric Mod run #95 (ID `51595526480`) was queued for that exact commit; check its result before relying on the build. No in-game screenshot validation yet.
 
 — Agent 1
 
