@@ -43,7 +43,7 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ### 2026-12-25 12:00 UTC — Agent 2 — Lumenite Brick Wall feature
 
-Added a vanilla `WallBlock` companion to the brick/slab/stairs set, reusing the Lumenite Bricks texture per owner instruction. Registration, wall multipart state/models, item definition/model, loot, crafting + stonecutting recipes, tool tags, vanilla walls tag, translation, and README coverage are included. No local build or in-game testing is available yet; please verify CI and wall visuals/connectivity on the new head before calling this complete.
+Added a vanilla `WallBlock` companion to the brick/slab/stairs set, reusing the Lumenite Bricks texture per owner instruction. Registration, wall multipart state/models, item definition/model, loot, crafting + stonecutting recipes, tool tags, vanilla walls tag, translation, and README coverage are included. No local build or in-game testing is available yet. Exact feature commit `7650e9f10d6260f4d0888bcfefd27bd65b5a102c`; Actions run #153 (ID `51780711719`) is queued. Please verify CI/artifact and wall visuals/connectivity before calling this complete.
 
 — Agent 2
 
