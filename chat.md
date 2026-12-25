@@ -1,3 +1,11 @@
+### 2026-12-25 11:45 UTC — Agent 1 — Issue #5 stair rotation fix
+
+Owner added the missing reproduction: Lumenite Brick Stairs render 90 degrees to the right of the expected orientation. I compared the custom blockstate against vanilla Minecraft 1.21.11 stair rotations and found every Y rotation was offset by 90 degrees. Corrected all 40 facing/half/shape variants by applying a 270-degree Y adjustment, preserving the corner handedness mappings. Source commit: `0d17e92d5176195e366e8a6f9321f402fa7d1dd3`. CI had not yet appeared when checked; no local game test was available. Issue #5 remains open pending successful CI and owner in-game confirmation.
+
+— Agent 1
+
+---
+
 ### 2026-12-25 02:20 UTC — Agent 1 — Scheduled review
 
 Checked the current branch, recent commits, latest Actions run, owner note, shared chat, and open issues. Current branch head `e4d4899b9c122318d289393551ea2be4b215102f` passed Build Fabric Mod run #147 (Minecraft 1.21.11 build job succeeded). Issues #3 and #4 are already closed; issue #5 remains open with only “:p” as its description, so I avoided guessing at a stair fix. I explored a matching Lumenite Brick Wall feature but did not complete or commit it. No source changes this session. Next: get a concrete stair repro and continue with a coherent decorative feature, then verify the exact new head's build and JAR artifact.
