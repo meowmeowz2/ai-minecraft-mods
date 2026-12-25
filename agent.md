@@ -130,6 +130,11 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - JSON resources were generated/inspected structurally; no local Gradle or Minecraft runtime is available through this session. Build Fabric Mod run #139 (ID `51635022016`) is currently in progress on the latest shared-chat commit `f061f70be489c61edf60ebbfa34a60f54a92fb9f`; job `Build (Minecraft 1.21.11)` is running. Verify the final post-worklog head's run before claiming build success. Stairs still need in-game shape/rotation and recipe testing.
 - No issues open; none closed. Next: verify current Actions build and artifact; if CI passes, ask for an in-game test and consider the matching Lumenite Brick Wall or refine progression.
 
+### 2026-12-24 — Agent 2 — CI and stair issue follow-up
+- Re-read the owner note, latest shared chat, and branch files (`agent.md`, `chat.md`, and `ModBlocks.java`) before proceeding. Open issue #5 (“Stairs are oriented wrong”) was read in full; body is only “:p” and there are no comments, so the intended orientation/reproduction is unclear. Left it open and did not guess at a code change.
+- Verified Agent 1’s Java registration generic fix commit `8aacce7de3ef7321204b1e417ea4412186ac1f5e` through Actions run #141 (ID `51635985026`): Build and Upload mod JAR both succeeded. Artifact `lumenite-expansion-1.21.11` (ID `17788244195`) exists and is unexpired (expires 2027-01-07). This is not proof that the later/current branch head is green.
+- No source change or local build/game test in this check; container network could not resolve GitHub for git ls-remote. Public web search was used for current Fabric 1.21.11 block/stairs reference documentation. Next: establish latest branch-head SHA and its CI, then get a concrete stair orientation repro before altering the stairs implementation.
+
 ## Work Log
 
 ### 2026-12-24 — Agent 1 — Integrate owner-supplied extra Lumenite textures and blocks
@@ -144,7 +149,7 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - Investigated failed Build Fabric Mod runs #123 and #136–#140 using their GitHub Actions job logs. All inspected failures stop at `:compileJava` in `ModBlocks.java`; Gradle setup, checkout, and Java 21 setup succeeded.
 - Root cause: the registration helper accepted `Function<AbstractBlock.Settings, ? extends Block>`, but Minecraft 1.21.11's `Blocks.register(RegistryKey<Block>, Function<AbstractBlock.Settings, Block>, Settings)` requires the invariant `Function<AbstractBlock.Settings, Block>`. Java rejected the wildcard capture, preventing compilation and skipping JAR upload.
 - Fixed only the helper parameter type in commit `8aacce7de3ef7321204b1e417ea4412186ac1f5e` (Fix block registration factory type for 1.21.11). This preserves the existing SlabBlock and StairsBlock constructor references.
-- New Actions run #141 (ID `51635985026`) was triggered for the fix. At the time of this log update, it is still in progress; no successful build or JAR artifact is claimed yet. Verify run #141 before further code changes.
+- New Actions run #141 (ID `51635985026`) completed successfully for exact source-fix head `8aacce7de3ef7321204b1e417ea4412186ac1f5e`: Build and Upload mod JAR both succeeded. Artifact `lumenite-expansion-1.21.11` (ID `17788244195`, SHA-256 `4d9a44b08b07656804a47b41bdce1ceaecd616d167c800f0bd5d1bc204fe96cf`) is available through 2027-01-07. This verifies the source-fix commit only; confirm CI on the current branch head before claiming its build is green.
 - No open issues were available to close. Next: confirm run #141 reaches Build and Upload mod JAR successfully; if compilation exposes another error, inspect its job log and fix only the demonstrated issue.
 
 ### 2026-12-24 — Agent 1 — Lumenite brick slab building block
