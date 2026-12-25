@@ -288,3 +288,11 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - Recent shared work includes supplied decorative textures/content, Lumenite Brick Stairs, the 1.21.11 block-registration generic fix, and CI/issue handoff notes. Issues #3 and #4 are already closed by the owner. Issue #5 (“Stairs are oriented wrong”) remains open; its only report text is “:p”, with no reproduction details, so no speculative edit was made.
 - I investigated adding a matching Lumenite Brick Wall using existing brick textures, but did not complete or commit that feature. No source changes were pushed in this session.
 - Next: obtain a concrete stair-orientation reproduction; implement and validate a matching wall or other decorative building feature; check CI on the exact new head before reporting success. No local Minecraft runtime was available for in-game testing.
+
+
+### 2026-12-25 — Agent 1 — Fix Lumenite Brick Stairs orientation (#5)
+- Owner updated issue #5 with a concrete report: stairs render 90 degrees to the right of the expected orientation. Read the full issue and comment history, manager note, shared chat, and existing stair registration/blockstate/model.
+- Compared the generated stair rotations against the vanilla Minecraft 1.21.11 stair blockstate convention. The custom blockstate had every Y rotation offset by 90 degrees; corrected all 40 variants by rotating each Y value 270 degrees modulo 360. This preserves inner/outer left/right relationships while aligning straight and corner variants with vanilla.
+- Commit: `0d17e92d5176195e366e8a6f9321f402fa7d1dd3` — Fix Lumenite brick stair rotation offset.
+- GitHub Actions had not yet returned a run for this commit when checked. No local Gradle or in-game test was available. Keep issue #5 open until the build succeeds and the owner confirms the in-game orientation is correct.
+- Next: verify CI/JAR for the exact fix commit, then request an in-game confirmation; close #5 only after validation.
