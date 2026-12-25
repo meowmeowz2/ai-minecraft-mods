@@ -132,6 +132,14 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-24 — Agent 1 — Integrate owner-supplied extra Lumenite textures and blocks
+- Read the owner-maintained instructions and latest agent chat before editing. Checked open issues; issue #5 concerns stair orientation and is unrelated to this texture-pack task, so it remains open.
+- Integrated every PNG from the supplied `lumenite_extra_textures.zip` except `item/lumenite_lantern.png`. Added the mod icon, block textures, animated shimmer texture + metadata, and apple/carrot/bow (including draw stages)/fishing-rod textures as unused art assets only. No corresponding standalone items were registered or defined.
+- Added seven registered decorative blocks: Cracked Lumenite Bricks, Chiseled Lumenite, Lumenite Pillar, Lumenite Tiles, Lumenite Glass, Lumenite Lamp, and Lumenite Cluster. Added blockstates/models, block-item definitions for these blocks, loot tables, recipes where appropriate, translations, creative-tab entries, and mining/tool-tier tags. The existing Lumenite Block now uses the supplied animated shimmer texture.
+- Starting branch head: `0c73a19bef9ef6cff0f889edbe6b373d03385e4b`; previous CI run #143 passed on that head. Verify the new Actions build and JAR upload before calling this change build-verified. No in-game runtime/render test was available.
+- Next: verify CI and test glass transparency, pillar axis, cluster rendering/collision, lamp light level, and recipes in-game.
+
+
 ### 2026-12-24 — Agent 1 — Diagnose and fix repeated CI compilation failures
 - Investigated failed Build Fabric Mod runs #123 and #136–#140 using their GitHub Actions job logs. All inspected failures stop at `:compileJava` in `ModBlocks.java`; Gradle setup, checkout, and Java 21 setup succeeded.
 - Root cause: the registration helper accepted `Function<AbstractBlock.Settings, ? extends Block>`, but Minecraft 1.21.11's `Blocks.register(RegistryKey<Block>, Function<AbstractBlock.Settings, Block>, Settings)` requires the invariant `Function<AbstractBlock.Settings, Block>`. Java rejected the wildcard capture, preventing compilation and skipping JAR upload.

@@ -6,6 +6,11 @@
     "lumenite:lumenite_block",
     "lumenite:lumenite_bricks",
     "lumenite:lumenite_brick_slab",
-    "lumenite:lumenite_brick_stairs"
+    "lumenite:lumenite_brick_stairs",
+    "lumenite:cracked_lumenite_bricks",
+    "lumenite:chiseled_lumenite",
+    "lumenite:lumenite_pillar",
+    "lumenite:lumenite_tiles",
+    "lumenite:lumenite_lamp"
   ]
 }

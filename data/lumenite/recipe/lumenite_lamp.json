@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " I ",
+    "IGI",
+    " I "
+  ],
+  "key": {
+    "I": "lumenite:lumenite_ingot",
+    "G": "lumenite:lumenite_glass"
+  },
+  "result": {
+    "id": "lumenite:lumenite_lamp",
+    "count": 1
+  }
+}

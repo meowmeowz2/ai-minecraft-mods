@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "category": "building",
+  "ingredient": "lumenite:lumenite_bricks",
+  "result": {
+    "id": "lumenite:lumenite_tiles",
+    "count": 4
+  }
+}

@@ -6,6 +6,7 @@
   "description": "A crystal-themed content expansion adding Lumenite materials, ores, and building blocks.",
   "authors": ["meowmeowz2", "ChatGPT"],
   "license": "All-Rights-Reserved",
+  "icon": "icon.png",
   "environment": "*",
   "entrypoints": {
     "main": ["dev.meowmeowz2.lumenite.LumeniteMod"]

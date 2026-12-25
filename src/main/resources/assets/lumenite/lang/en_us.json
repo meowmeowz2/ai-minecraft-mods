@@ -15,5 +15,12 @@
   "block.lumenite.lumenite_block": "Lumenite Block",
   "block.lumenite.lumenite_bricks": "Lumenite Bricks",
   "block.lumenite.lumenite_brick_slab": "Lumenite Brick Slab",
-  "block.lumenite.lumenite_brick_stairs": "Lumenite Brick Stairs"
+  "block.lumenite.lumenite_brick_stairs": "Lumenite Brick Stairs",
+  "block.lumenite.cracked_lumenite_bricks": "Cracked Lumenite Bricks",
+  "block.lumenite.chiseled_lumenite": "Chiseled Lumenite",
+  "block.lumenite.lumenite_pillar": "Lumenite Pillar",
+  "block.lumenite.lumenite_tiles": "Lumenite Tiles",
+  "block.lumenite.lumenite_glass": "Lumenite Glass",
+  "block.lumenite.lumenite_lamp": "Lumenite Lamp",
+  "block.lumenite.lumenite_cluster": "Lumenite Cluster"
 }

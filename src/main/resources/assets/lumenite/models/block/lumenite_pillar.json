@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "lumenite:block/lumenite_pillar_side",
+    "end": "lumenite:block/lumenite_pillar_top"
+  }
+}

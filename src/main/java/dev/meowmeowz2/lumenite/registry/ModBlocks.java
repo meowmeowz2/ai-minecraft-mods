@@ -29,6 +29,14 @@ public final class ModBlocks {
             settings -> new StairsBlock(LUMENITE_BRICKS.getDefaultState(), settings),
             AbstractBlock.Settings.create().strength(4.0f).requiresTool());
 
+    public static final Block CRACKED_LUMENITE_BRICKS = register("cracked_lumenite_bricks", AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block CHISELED_LUMENITE = register("chiseled_lumenite", AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block LUMENITE_PILLAR = register("lumenite_pillar", net.minecraft.block.PillarBlock::new, AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block LUMENITE_TILES = register("lumenite_tiles", AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block LUMENITE_GLASS = register("lumenite_glass", AbstractBlock.Settings.create().strength(0.3f).nonOpaque());
+    public static final Block LUMENITE_LAMP = register("lumenite_lamp", AbstractBlock.Settings.create().strength(2.0f).luminance(state -> 15));
+    public static final Block LUMENITE_CLUSTER = register("lumenite_cluster", AbstractBlock.Settings.create().noCollision().nonOpaque().breakInstantly());
+
     private ModBlocks() {}
 
     private static Block register(String name, AbstractBlock.Settings settings) {
@@ -50,6 +58,13 @@ public final class ModBlocks {
             entries.add(LUMENITE_BRICKS);
             entries.add(LUMENITE_BRICK_SLAB);
             entries.add(LUMENITE_BRICK_STAIRS);
+            entries.add(CRACKED_LUMENITE_BRICKS);
+            entries.add(CHISELED_LUMENITE);
+            entries.add(LUMENITE_PILLAR);
+            entries.add(LUMENITE_TILES);
+            entries.add(LUMENITE_GLASS);
+            entries.add(LUMENITE_LAMP);
+            entries.add(LUMENITE_CLUSTER);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(entries -> {
             entries.add(LUMENITE_ORE);

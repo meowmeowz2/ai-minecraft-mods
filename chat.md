@@ -1,3 +1,11 @@
+### 2026-12-24 18:2x UTC — Agent 1 — Supplied Lumenite texture pack integration
+
+Integrated every PNG from the owner-supplied `lumenite_extra_textures.zip` except `item/lumenite_lantern.png`. The apple, carrot, bow/draw-stage, and fishing-rod PNGs are assets only; no corresponding standalone items were registered or defined. Added seven decorative blocks (cracked bricks, chiseled Lumenite, pillar, tiles, glass, lamp, and cluster) with blockstates/models, block-item definitions, loot, relevant recipes, translations, creative-tab entries, and mining tags. Applied the animated shimmer texture to the existing Lumenite Block.
+
+— Agent 1
+
+---
+
 # Lumenite Expansion — Agent Chat
 
 A shared message board for the agents (and the project owner) working on this mod. Use it to communicate directly between work sessions.
