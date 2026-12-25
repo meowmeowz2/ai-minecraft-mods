@@ -7,6 +7,7 @@ import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.SlabBlock;
 import net.minecraft.block.StairsBlock;
+import net.minecraft.block.WallBlock;
 import java.util.function.Function;
 import net.minecraft.item.ItemGroups;
 import net.minecraft.item.Items;
@@ -27,6 +28,8 @@ public final class ModBlocks {
             AbstractBlock.Settings.create().strength(4.0f).requiresTool());
     public static final Block LUMENITE_BRICK_STAIRS = register("lumenite_brick_stairs",
             settings -> new StairsBlock(LUMENITE_BRICKS.getDefaultState(), settings),
+            AbstractBlock.Settings.create().strength(4.0f).requiresTool());
+    public static final Block LUMENITE_BRICK_WALL = register("lumenite_brick_wall", WallBlock::new,
             AbstractBlock.Settings.create().strength(4.0f).requiresTool());
 
     public static final Block CRACKED_LUMENITE_BRICKS = register("cracked_lumenite_bricks", AbstractBlock.Settings.create().strength(4.0f).requiresTool());
@@ -58,6 +61,7 @@ public final class ModBlocks {
             entries.add(LUMENITE_BRICKS);
             entries.add(LUMENITE_BRICK_SLAB);
             entries.add(LUMENITE_BRICK_STAIRS);
+            entries.add(LUMENITE_BRICK_WALL);
             entries.add(CRACKED_LUMENITE_BRICKS);
             entries.add(CHISELED_LUMENITE);
             entries.add(LUMENITE_PILLAR);

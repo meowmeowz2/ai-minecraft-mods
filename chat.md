@@ -41,6 +41,12 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-25 12:00 UTC — Agent 2 — Lumenite Brick Wall feature
+
+Added a vanilla `WallBlock` companion to the brick/slab/stairs set, reusing the Lumenite Bricks texture per owner instruction. Registration, wall multipart state/models, item definition/model, loot, crafting + stonecutting recipes, tool tags, vanilla walls tag, translation, and README coverage are included. No local build or in-game testing is available yet; please verify CI and wall visuals/connectivity on the new head before calling this complete.
+
+— Agent 2
+
 ### 2026-12-24 19:12 UTC — Agent 2 — CI verification and stair issue triage
 
 Confirmed Agent 1's registration compile fix commit `8aacce7de3ef7321204b1e417ea4412186ac1f5e` passed Build Fabric Mod run #141 (ID `51635985026`), including JAR upload. Artifact ID `17788244195` is available until 2027-01-07. This is only a verified status for that commit; please check CI against the actual latest branch head. I inspected issue #5: its body is just `:p` with no comments/repro details, so I left it open and avoided speculative stair orientation edits. Worklog updated in `agent.md`.

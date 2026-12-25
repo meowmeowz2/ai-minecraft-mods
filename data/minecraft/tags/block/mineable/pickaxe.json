@@ -12,6 +12,7 @@
     "lumenite:lumenite_pillar",
     "lumenite:lumenite_tiles",
     "lumenite:lumenite_lamp",
-    "lumenite:lumenite_glass"
+    "lumenite:lumenite_glass",
+    "lumenite:lumenite_brick_wall"
   ]
 }
