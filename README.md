@@ -12,7 +12,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 - A complete Lumenite armor set: Helmet, Chestplate, Leggings, and Boots.
 - Furnace and blast-furnace processing recipes.
 - Creative inventory entries and English translations.
-- Advancement progression: discover a shard, refine it into an ingot, then collect a complete armor set to earn the “Full Radiance” challenge, 100 XP, and unlock the Axe and Sword recipes.
+- Advancement progression: discover a shard, refine it into an ingot, collect a complete armor set for “Full Radiance” (100 XP and equipment recipe unlocks), and gather the decorative building collection for “Architect of Radiance” (50 XP).
 
 ## Requirements
 
