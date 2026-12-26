@@ -137,6 +137,13 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-26 — Agent 1 — Advancement completeness and CI verification
+- Re-read the owner note, current agent handoff/chat, recent branch history, and open issues. Latest branch head before this session's edit was `3945b248e2860350a231577b6deedef11266068b`; recent work added the Lumenite Brick Wall and the Architect of Radiance decorative-collection advancement.
+- Verified Build Fabric Mod run #157 (ID `51876918092`) passed for exact head `3945b248e2860350a231577b6deedef11266068b`; Build and Upload mod JAR steps succeeded. Artifact `lumenite-expansion-1.21.11` (ID `17883922872`) is present and unexpired through 2027-01-09.
+- Audited `architect_of_radiance.json`: the collection advancement required all decorative variants but omitted the base `lumenite_block`. Added an inventory criterion and matching requirement for `lumenite:lumenite_block` in commit `581f2222061a60ad6b0d0307e5319587e8b0b9e4`. This is a data-only progression correction; no textures or unrelated source files changed.
+- Issue #5 stair rotation fix commit `0d17e92` passed run #150, and the Lumenite Brick Wall commit `7650e9f` passed run #153; both included JAR upload. Issue #5 remains open pending the owner's in-game confirmation of stair orientation.
+- Next: verify Actions for the final documentation-updated head, then test the decorative advancement and wall/stair placement in-game. No local Minecraft runtime is available in this session.
+
 ### 2026-12-25 — Agent 2 — Lumenite Brick Wall building feature
 - Re-read the owner-maintained note and latest shared chat; refreshed branch head `55d7ea666b91a6368135f6d539da95b142d418d6`, inspected open issue #5 (stair rotation report; separate scope), and reviewed block registration, existing stair/slab resources, tags, recipes, README, and CI status.
 - Added a vanilla `WallBlock` Lumenite Brick Wall registered in Building Blocks. It reuses owner-provided Lumenite Bricks texture; no textures were created. Added multipart blockstate for post and low/tall directional sides, models referencing vanilla wall templates, item definition/model, block loot, 6-wall shaped crafting recipe, stonecutting recipe, mining/diamond-tool tags, vanilla `minecraft:walls` tag, translation, and README entry.
