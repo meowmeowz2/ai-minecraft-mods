@@ -1,0 +1,186 @@
+{
+  "parent": "lumenite:lumenite_refined",
+  "display": {
+    "icon": {
+      "id": "lumenite:lumenite_brick_wall"
+    },
+    "title": "Architect of Radiance",
+    "description": "Collect the full set of Lumenite decorative building blocks.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_bricks"
+            ]
+          }
+        ]
+      }
+    },
+    "slab": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_brick_slab"
+            ]
+          }
+        ]
+      }
+    },
+    "stairs": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_brick_stairs"
+            ]
+          }
+        ]
+      }
+    },
+    "wall": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_brick_wall"
+            ]
+          }
+        ]
+      }
+    },
+    "cracked": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:cracked_lumenite_bricks"
+            ]
+          }
+        ]
+      }
+    },
+    "chiseled": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:chiseled_lumenite"
+            ]
+          }
+        ]
+      }
+    },
+    "pillar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_pillar"
+            ]
+          }
+        ]
+      }
+    },
+    "tiles": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_tiles"
+            ]
+          }
+        ]
+      }
+    },
+    "glass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_glass"
+            ]
+          }
+        ]
+      }
+    },
+    "lamp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_lamp"
+            ]
+          }
+        ]
+      }
+    },
+    "cluster": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_cluster"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bricks"
+    ],
+    [
+      "slab"
+    ],
+    [
+      "stairs"
+    ],
+    [
+      "wall"
+    ],
+    [
+      "cracked"
+    ],
+    [
+      "chiseled"
+    ],
+    [
+      "pillar"
+    ],
+    [
+      "tiles"
+    ],
+    [
+      "glass"
+    ],
+    [
+      "lamp"
+    ],
+    [
+      "cluster"
+    ]
+  ],
+  "rewards": {
+    "experience": 50
+  }
+}
