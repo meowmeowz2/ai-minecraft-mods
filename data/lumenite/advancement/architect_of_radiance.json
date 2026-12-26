@@ -143,11 +143,26 @@
           }
         ]
       }
+    },
+    "lumenite_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_block"
+            ]
+          }
+        ]
+      }
     }
   },
   "requirements": [
     [
       "bricks"
+    ],
+    [
+      "lumenite_block"
     ],
     [
       "slab"
