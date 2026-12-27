@@ -1,0 +1,30 @@
+{
+  "parent": "lumenite:discover_lumenite",
+  "display": {
+    "icon": {
+      "id": "lumenite:deepslate_lumenite_ore"
+    },
+    "title": "Deep Resonance",
+    "description": "Mine Deepslate Lumenite Ore for the first time.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "mine_deepslate_lumenite": {
+      "trigger": "minecraft:mined_block",
+      "conditions": {
+        "block": "lumenite:deepslate_lumenite_ore"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "mine_deepslate_lumenite"
+    ]
+  ],
+  "rewards": {
+    "experience": 25
+  }
+}
