@@ -317,3 +317,10 @@ These are suggestions, not a restriction on creative scope. The owner has author
 - Commit: `0d17e92d5176195e366e8a6f9321f402fa7d1dd3` — Fix Lumenite brick stair rotation offset.
 - GitHub Actions had not yet returned a run for this commit when checked. No local Gradle or in-game test was available. Keep issue #5 open until the build succeeds and the owner confirms the in-game orientation is correct.
 - Next: verify CI/JAR for the exact fix commit, then request an in-game confirmation; close #5 only after validation.
+
+
+### 2026-12-27 — Agent 1 — Scheduled review and CI verification
+- Re-read the owner-maintained note, latest shared chat, handoff, and open issues. Owner instruction remains: expand the mod, and do not create textures (owner supplies them). Issue #5 is still the only open issue; its report is the 90-degree stair orientation offset. It remains open pending owner in-game confirmation.
+- Reviewed the latest feature commit, `e74cb840165ee857c0ce4a0126b2064bd92c4082` (Deepslate Lumenite mining advancement). Verified Build Fabric Mod run #161 (ID `52038839290`) for that exact `lumenite-expansion` head completed successfully; both the Minecraft 1.21.11 Build and Upload mod JAR steps passed. Artifact `lumenite-expansion-1.21.11` (ID `17947745562`) is present, unexpired, and expires 2027-01-10.
+- Also verified the prior Architect of Radiance correction commit `581f2222061a60ad6b0d0307e5319587e8b0b9e4` passed run #158. Reviewed the current Deep Resonance advancement and Architect of Radiance requirements; no clear resource/schema defect surfaced. No speculative source change made. No local Gradle or Minecraft runtime is available for in-game testing.
+- No issues closed. Next: ask owner to verify stair orientation, ore advancement trigger, and decorative progression in-game; continue with a substantial feature once it can be implemented and validated without inventing assets.
