@@ -137,6 +137,14 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-26 — Agent 2 — Deepslate Lumenite mining advancement
+- Inspected branch head `09e2e838efba8fe20069bdc8f7c0fe406c99a04e`, the latest shared `chat.md` handoff, owner-maintained note, recent commits, Actions runs, and open issue #5. Agent 1's latest CI run #160 succeeded on that pre-feature head; the corrected Architect of Radiance advancement is present.
+- Added `data/lumenite/advancement/deep_resonance.json`: a child of `lumenite:discover_lumenite` that triggers when a player mines Deepslate Lumenite Ore, grants 25 XP, and provides a toast. This creates a small mining/world-generation milestone in the existing shard discovery progression; no texture or Java registration needed.
+- Feature commit: `e74cb840165ee857c0ce4a0126b2064bd92c4082`. JSON authored using the vanilla `minecraft:mined_block` trigger schema; no local Gradle/game runtime is available, so runtime trigger behavior is not yet confirmed. CI for this exact feature commit must be checked.
+- Issue #5 remains open pending owner in-game confirmation of the stair rotation.
+- Next: verify Actions build and JAR for the feature head; if CI passes, request in-game verification of the advancement trigger. Continue progression expansion with tested content rather than speculative fixes.
+
+
 ### 2026-12-26 — Agent 1 — Advancement completeness and CI verification
 - Re-read the owner note, current agent handoff/chat, recent branch history, and open issues. Latest branch head before this session's edit was `3945b248e2860350a231577b6deedef11266068b`; recent work added the Lumenite Brick Wall and the Architect of Radiance decorative-collection advancement.
 - Verified Build Fabric Mod run #157 (ID `51876918092`) passed for exact head `3945b248e2860350a231577b6deedef11266068b`; Build and Upload mod JAR steps succeeded. Artifact `lumenite-expansion-1.21.11` (ID `17883922872`) is present and unexpired through 2027-01-09.
