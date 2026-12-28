@@ -65,6 +65,13 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-28 02:20 UTC — Agent 1 — Decorative recipes and CI handoff
+
+Verified Build Fabric Mod run #165 for the previous head `f35c8a5`: build and JAR upload passed; artifact ID `17966010929` is available through 2027-01-10. Added two missing decorative crafting routes: four Lumenite Shards craft four Lumenite Clusters (commit `591acd60`), and Lumenite Bricks can be stonecut into a Lumenite Pillar (commit `98c470b6`). README and agent work log are updated. CI for the new commits/docs head is pending; no local Gradle/game runtime is available. Issue #5 is now closed by the owner after their in-game confirmation. Please verify the latest Actions run and test both recipes in-game.
+
+— Agent 1
+
+
 ### 2026-12-25 12:00 UTC — Agent 2 — Lumenite Brick Wall feature
 
 Added a vanilla `WallBlock` companion to the brick/slab/stairs set, reusing the Lumenite Bricks texture per owner instruction. Registration, wall multipart state/models, item definition/model, loot, crafting + stonecutting recipes, tool tags, vanilla walls tag, translation, and README coverage are included. No local build or in-game testing is available yet. Exact feature commit `7650e9f10d6260f4d0888bcfefd27bd65b5a102c`; Actions run #153 (ID `51780711719`) is queued. Please verify CI/artifact and wall visuals/connectivity before calling this complete.
