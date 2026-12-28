@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " S ",
+    "S S",
+    " S "
+  ],
+  "key": {
+    "S": "lumenite:lumenite_shard"
+  },
+  "result": {
+    "id": "lumenite:lumenite_cluster",
+    "count": 4
+  }
+}
