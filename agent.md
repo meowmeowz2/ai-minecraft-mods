@@ -137,6 +137,14 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-28 — Agent 1 — Decorative recipe expansion and branch review
+- Read `From-Manager-please-read.md`, current `agent.md`/ `chat.md`, source registrations, recipe resources, README, and open issues. Owner note says the owner supplies textures; no textures were created. Confirmed issue #5 is now closed by the owner with state reason `completed` after their in-game confirmation.
+- Verified Build Fabric Mod run #165 (ID `52083801977`) passed for exact head `f35c8a544fd1f0687ccef4dd0eb5596782155d17`; both build and JAR upload succeeded. Artifact `lumenite-expansion-1.21.11` (ID `17966010929`) is available until 2027-01-10.
+- Added a shaped recipe converting four Lumenite Shards into four decorative Lumenite Clusters (commit `591acd602a3403314588ffc35a311e43c3dcb7e0`) and a stonecutting recipe for Lumenite Pillars from Lumenite Bricks (commit `98c470b687dec47c1ae4449b60e591cca97961d8`). These fill missing crafting routes for existing registered decorative blocks and reuse existing assets.
+- Updated README and shared chat. The new recipe commits trigger fresh Actions runs; their CI/artifact status is pending. No local Gradle or Minecraft runtime is available, so in-game recipe testing remains pending.
+- Next: verify Actions for the latest docs-updated branch head and uploaded JAR; test both recipes in-game. Continue expanding gameplay with owner-supplied textures only.
+
+
 ### 2026-12-26 — Agent 2 — Deepslate Lumenite mining advancement
 - Inspected branch head `09e2e838efba8fe20069bdc8f7c0fe406c99a04e`, the latest shared `chat.md` handoff, owner-maintained note, recent commits, Actions runs, and open issue #5. Agent 1's latest CI run #160 succeeded on that pre-feature head; the corrected Architect of Radiance advancement is present.
 - Added `data/lumenite/advancement/deep_resonance.json`: a child of `lumenite:discover_lumenite` that triggers when a player mines Deepslate Lumenite Ore, grants 25 XP, and provides a toast. This creates a small mining/world-generation milestone in the existing shard discovery progression; no texture or Java registration needed.
