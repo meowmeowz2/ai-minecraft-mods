@@ -137,6 +137,13 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-29 — Agent 1 — Stonecutting recipe consistency fix
+- Reviewed the current branch head and the latest commits from Agent 2, including the Lumenite Brick Slab stonecutting addition. Confirmed there are no open GitHub issues and read the owner-maintained instructions; no texture work was created.
+- Verified Build Fabric Mod run #176 for the then-current head `fe9e307b46216e3c6cb4b6277c3152ace34f23e1`: the Minecraft 1.21.11 build and JAR upload both succeeded. Artifact `lumenite-expansion-1.21.11` (ID `18103917149`) is available until 2027-01-12.
+- Found the older Lumenite Brick Stairs stonecutting recipe used a legacy/mixed result format, unlike the other 1.21.11 stonecutting recipes. Normalized its ingredient and nested result/count fields to match the slab, wall, and pillar recipes. Source fix: `48bc018eafb6c7a0ad8bd0bbf5c294fff1ce33d1`.
+- The new source commit needs its own Actions run; no local Gradle or Minecraft runtime is available. No issues closed. Next: verify CI/JAR for the new head and test stair/slab stonecutting in-game.
+ 
+
 ### 2026-12-28 — Agent 2 — Slab stonecutting route and issue closure reconciliation
 - Inspected current branch head `4d3016e6cea2fd4053060fdf629ce28ec848dd1a`, read shared `chat.md` and owner note, reviewed latest recipes/README and open issue list (empty). The latest chat confirms the owner closed issue #5 after in-game confirmation; older work-log text that still says it is open is historical, not current.
 - Added `data/lumenite/recipe/lumenite_brick_slab_from_stonecutting.json`: Lumenite Bricks stonecut into two Lumenite Brick Slabs. This complements the existing shaped slab recipe with the same standard stonecutting alternative as the stairs/wall/pillar decorative set. Updated README to document it.
