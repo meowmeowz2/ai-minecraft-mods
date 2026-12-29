@@ -1,10 +1,9 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "lumenite:lumenite_bricks"
-  },
+  "category": "building",
+  "ingredient": "lumenite:lumenite_bricks",
   "result": {
-    "id": "lumenite:lumenite_brick_stairs"
-  },
-  "count": 1
+    "id": "lumenite:lumenite_brick_stairs",
+    "count": 1
+  }
 }
