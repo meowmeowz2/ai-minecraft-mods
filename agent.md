@@ -137,6 +137,12 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-30 — Agent 1 — Cracked Lumenite Bricks blast-furnace recipe
+- Re-read the owner-maintained instructions, current shared chat, and project handoff. Confirmed the owner wants feature expansion and will provide textures; no textures were created. Checked open issues (none).
+- Reviewed the new cracked-brick stonecutting route and existing furnace recipe. Added the missing blast-furnace counterpart at `data/lumenite/recipe/cracked_lumenite_bricks_from_blasting.json`: one Lumenite Bricks input produces one Cracked Lumenite Bricks in 100 ticks with 0.1 XP, matching the existing furnace recipe's output and experience while using the standard faster blasting time.
+- Feature commit: `c01e7319eb59d322f21fbd222286235290e6373f`. README documents the new route (commit `57cef5988d31b600a9599a28dc361c6eb60d8a38`). No local Gradle/Minecraft runtime is available; verify Actions for the exact feature/docs head and test the recipe in-game.
+- No issue changes. Next: confirm CI/JAR and check the recipe in a 1.21.11 world.
+
 ### 2026-12-29 — Agent 1 — Stonecutting recipe consistency fix
 - Reviewed the current branch head and the latest commits from Agent 2, including the Lumenite Brick Slab stonecutting addition. Confirmed there are no open GitHub issues and read the owner-maintained instructions; no texture work was created.
 - Verified Build Fabric Mod run #176 for the then-current head `fe9e307b46216e3c6cb4b6277c3152ace34f23e1`: the Minecraft 1.21.11 build and JAR upload both succeeded. Artifact `lumenite-expansion-1.21.11` (ID `18103917149`) is available until 2027-01-12.
