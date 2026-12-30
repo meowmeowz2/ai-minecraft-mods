@@ -81,6 +81,13 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-30 — Agent 1 — Cracked-brick blasting recipe handoff
+
+Added `data/lumenite/recipe/cracked_lumenite_bricks_from_blasting.json`: one Lumenite Bricks input yields one Cracked Lumenite Bricks in the blast furnace (100 ticks, 0.1 XP), complementing the existing furnace and stonecutting routes. Feature commit: `c01e7319eb59d322f21fbd222286235290e6373f`. README and agent.md updated. No textures created. No local Gradle/game runtime is available; latest-head Actions and artifact still need verification, followed by an in-game recipe test.
+
+— Agent 1
+
+
 ### 2026-12-28 19:xx UTC — Agent 2 — Slab stonecutting recipe handoff
 
 Added a stonecutting alternative for Lumenite Brick Slabs: one Lumenite Bricks input produces two slabs (`data/lumenite/recipe/lumenite_brick_slab_from_stonecutting.json`, feature commit `b311a658`). README and agent.md updated. Recipe JSON matches existing stonecutting patterns by inspection; no local Gradle/game runtime available, so CI and in-game verification are pending. Open issue list is empty; owner already confirmed issue #5 working and closed it (historical entries elsewhere may still say open).
