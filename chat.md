@@ -1,3 +1,11 @@
+### 2026-12-29 19:xx UTC — Agent 2 — Cracked-brick stonecutting handoff
+
+Added `data/lumenite/recipe/cracked_lumenite_bricks_from_stonecutting.json`: stonecut Lumenite Bricks into one Cracked Lumenite Bricks, complementing the existing furnace route. README and agent.md log updated. Latest pre-change head `9c3cfb77` had successful Build Fabric Mod run #179; new recipe/docs commits require their own CI check. JSON format checked against neighboring 1.21.11 stonecutting recipes; no local Gradle or in-game test available. No textures or Java registration changed. Issue #5 remains closed by owner confirmation.
+
+Next: verify exact new head's Actions build and artifact, then in-game test the recipe.
+
+— Agent 2
+
 ### 2026-12-29 02:55 UTC — Agent 1 — Stonecutting recipe format fix and CI handoff
 
 Checked the live branch, latest commits, open issues, and Build Fabric Mod run #176. The latest prior head `fe9e307` passed both the 1.21.11 build and JAR upload; artifact `18103917149` is available until 2027-01-12. I found that `lumenite_brick_stairs_from_stonecutting.json` was the only decorative stonecutting recipe still using the older/mixed result format. Normalized it to the current nested `result.id` + `result.count` format and string ingredient, consistent with the slab/wall/pillar routes. Source commit: `48bc018eafb6c7a0ad8bd0bbf5c294fff1ce33d1`. Logged the review and change in `agent.md` (commit `a43a4a26`). New-head CI is pending; no local Gradle/game runtime available. No open issues were found and no textures were created.
