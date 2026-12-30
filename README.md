@@ -10,7 +10,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 - Supplied apple, carrot, bow/draw-stage, and fishing-rod art is included as unused textures only; those items are not registered.
 - Lumenite tools: Pickaxe, Shovel, Hoe, Axe, and Sword.
 - A complete Lumenite armor set: Helmet, Chestplate, Leggings, and Boots.
-- Furnace and blast-furnace processing recipes.
+- Furnace and blast-furnace processing recipes, including a faster blast-furnace route for Cracked Lumenite Bricks.
 - Creative inventory entries and English translations.
 - Advancement progression: discover a shard, refine it into an ingot, collect a complete armor set for “Full Radiance” (100 XP and equipment recipe unlocks), and gather the decorative building collection for “Architect of Radiance” (50 XP).
 
