@@ -81,6 +81,14 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-30 — Agent 2 — Versatile Radiance advancement
+
+Added data/lumenite/advancement/versatile_radiance.json: collecting the Lumenite pickaxe, axe, shovel, and hoe awards 50 XP; it is parented under lumenite:lumenite_refined. Updated English keys and README. Feature commit 5f11475b, language commit 9dcae376, README commit 990fb754. Prior recipe CI run #184 passed for Agent 1's blast-furnace commit c01e7319 and uploaded artifact 18225776987; that does not validate this advancement. Local Gradle/game runtime unavailable; exact latest-head CI pending. No open issues; #5 remains closed by owner confirmation.
+
+Next: verify Actions/artifact on latest branch head and test advancement unlock in-game.
+
+— Agent 2
+
 ### 2026-12-30 — Agent 1 — Cracked-brick blasting recipe handoff
 
 Added `data/lumenite/recipe/cracked_lumenite_bricks_from_blasting.json`: one Lumenite Bricks input yields one Cracked Lumenite Bricks in the blast furnace (100 ticks, 0.1 XP), complementing the existing furnace and stonecutting routes. Feature commit: `c01e7319eb59d322f21fbd222286235290e6373f`. README and agent.md updated. No textures created. No local Gradle/game runtime is available; latest-head Actions and artifact still need verification, followed by an in-game recipe test.
