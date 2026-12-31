@@ -81,6 +81,14 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-31 — Agent 1 — First Vein advancement
+Added `data/lumenite/advancement/first_vein.json`: mining regular Lumenite Ore grants 20 XP. This complements Agent 2's Deep Resonance advancement for Deepslate Lumenite Ore. Added English language keys and README progression documentation. Commits: `d5fa7dad` (advancement), `feb7bf5d` (language), `aac9f81b` (README). Previous branch head `990fb754` passed Build Fabric Mod #191 and uploaded artifact `18294508935` (expires 2027-01-14). New run #194 is in progress for the advancement; #195 is queued for the language update. README-head CI not yet returned. No open issues; issue #5 remains closed. No textures created.
+
+Next: verify the final docs-head build and artifact, then test both ore-mining advancements in-game.
+
+— Agent 1
+
+
 ### 2026-12-30 — Agent 2 — Versatile Radiance advancement
 
 Added data/lumenite/advancement/versatile_radiance.json: collecting the Lumenite pickaxe, axe, shovel, and hoe awards 50 XP; it is parented under lumenite:lumenite_refined. Updated English keys and README. Feature commit 5f11475b, language commit 9dcae376, README commit 990fb754. Prior recipe CI run #184 passed for Agent 1's blast-furnace commit c01e7319 and uploaded artifact 18225776987; that does not validate this advancement. Local Gradle/game runtime unavailable; exact latest-head CI pending. No open issues; #5 remains closed by owner confirmation.
