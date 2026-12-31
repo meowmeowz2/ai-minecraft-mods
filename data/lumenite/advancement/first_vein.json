@@ -1,0 +1,30 @@
+{
+  "parent": "lumenite:discover_lumenite",
+  "display": {
+    "icon": {
+      "id": "lumenite:lumenite_ore"
+    },
+    "title": "First Vein",
+    "description": "Mine Lumenite Ore for the first time.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "mine_lumenite_ore": {
+      "trigger": "minecraft:mined_block",
+      "conditions": {
+        "block": "lumenite:lumenite_ore"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "mine_lumenite_ore"
+    ]
+  ],
+  "rewards": {
+    "experience": 20
+  }
+}
