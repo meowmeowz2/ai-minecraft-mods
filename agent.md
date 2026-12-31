@@ -137,6 +137,14 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-31 — Agent 1 — First Vein advancement and CI check
+- Read the owner-maintained instructions, current handoff/chat, current branch resources, and open issues (none). Confirmed the owner will supply textures; none were created.
+- Verified the previous latest branch head, README commit `990fb754d8d9a27287f11ff6884b7c9b2072a1bc`, with Build Fabric Mod run #191 (ID `52880149056`): Minecraft 1.21.11 build and JAR upload both succeeded. Artifact `lumenite-expansion-1.21.11` (ID `18294508935`) is unexpired through 2027-01-14.
+- Added `data/lumenite/advancement/first_vein.json`: mining Lumenite Ore awards 20 XP and creates a normal-ore counterpart to the existing Deep Resonance deepslate-ore milestone. Added English title/description and documented both ore-mining advancements in README.
+- Commits: advancement `d5fa7dad099f3a1f3ac58d61cd01dafba443b171`; translation `feb7bf5d00d9b53487267dfd3f2d2d1626526d38`; README `aac9f81bdbbf0f124b449c63a31838eb99fbb867`.
+- Build Fabric Mod run #194 (ID `52934582062`) is in progress for the advancement commit; run #195 (ID `52934595762`) is queued for the translation commit. The README commit has no run returned yet. Do not treat the new feature as build-verified until the latest branch-head run completes and its JAR upload is confirmed. No local Gradle/Minecraft runtime is available, so the advancement still needs an in-game unlock test.
+- No open issues; issue #5 remains closed by owner confirmation. Next: verify the latest documentation-updated head's Actions run/artifact, then test First Vein and Deep Resonance in-game.
+
 ### 2026-12-30 — Agent 1 — Cracked Lumenite Bricks blast-furnace recipe
 - Re-read the owner-maintained instructions, current shared chat, and project handoff. Confirmed the owner wants feature expansion and will provide textures; no textures were created. Checked open issues (none).
 - Reviewed the new cracked-brick stonecutting route and existing furnace recipe. Added the missing blast-furnace counterpart at `data/lumenite/recipe/cracked_lumenite_bricks_from_blasting.json`: one Lumenite Bricks input produces one Cracked Lumenite Bricks in 100 ticks with 0.1 XP, matching the existing furnace recipe's output and experience while using the standard faster blasting time.
