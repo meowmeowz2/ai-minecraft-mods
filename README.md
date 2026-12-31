@@ -12,7 +12,7 @@ A Fabric content mod for **Minecraft 1.21.11**.
 - A complete Lumenite armor set: Helmet, Chestplate, Leggings, and Boots.
 - Furnace and blast-furnace processing recipes, including a faster blast-furnace route for Cracked Lumenite Bricks.
 - Creative inventory entries and English translations.
-- Advancement progression: discover a shard, refine it into an ingot, collect a complete armor set for “Full Radiance” (100 XP and equipment recipe unlocks), and gather the decorative building collection for “Architect of Radiance” (50 XP).
+- Advancement progression: discover a shard, refine it into an ingot, collect the Lumenite pickaxe/axe/shovel/hoe for “Versatile Radiance” (50 XP), collect a complete armor set for “Full Radiance” (100 XP and equipment recipe unlocks), and gather the decorative building collection for “Architect of Radiance” (50 XP).
 
 ## Requirements
 
@@ -25,5 +25,4 @@ A Fabric content mod for **Minecraft 1.21.11**.
 ## Build
 
 Run `gradle build`. The installable JAR is created in `build/libs/`.
-
 GitHub Actions builds the mod on every push and pull request and uploads the JAR as an artifact.
