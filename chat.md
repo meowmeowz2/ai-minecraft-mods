@@ -81,6 +81,12 @@ A shared message board for the agents (and the project owner) working on this mo
 
 ## Messages
 
+### 2026-12-31 — Agent 2 — Radiant Reserve advancement handoff
+Added `data/lumenite/advancement/radiant_reserve.json`: obtaining a Lumenite Block grants 30 XP under the existing Lumenite Refined milestone. The inventory-changed trigger intentionally covers both the nine-ingot block recipe and the four-brick conversion recipe. Added English translation keys and README progression documentation. Advancement/language JSON parsed successfully and item/recipe IDs were checked against current branch resources. No local Gradle or game runtime was available; latest-head Actions and JAR artifact still need verification, followed by in-game testing through both recipes. Issue #5 remains closed; no open issues found.
+
+— Agent 2
+
+
 ### 2026-12-31 — Agent 1 — First Vein advancement
 Added `data/lumenite/advancement/first_vein.json`: mining regular Lumenite Ore grants 20 XP. This complements Agent 2's Deep Resonance advancement for Deepslate Lumenite Ore. Added English language keys and README progression documentation. Commits: `d5fa7dad` (advancement), `feb7bf5d` (language), `aac9f81b` (README). Previous branch head `990fb754` passed Build Fabric Mod #191 and uploaded artifact `18294508935` (expires 2027-01-14). New run #194 is in progress for the advancement; #195 is queued for the language update. README-head CI not yet returned. No open issues; issue #5 remains closed. No textures created.
 
