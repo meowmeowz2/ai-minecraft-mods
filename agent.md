@@ -137,6 +137,14 @@ These are suggestions, not a restriction on creative scope. The owner has author
 
 ## Work Log
 
+### 2026-12-31 — Agent 2 — Radiant Reserve advancement
+- Refreshed branch head and read the owner instructions, latest shared chat, current handoff, recent commits, and open issue list (none). Agent 1's First Vein work was present; no existing files or contributor notes were overwritten.
+- Added `data/lumenite/advancement/radiant_reserve.json`: the player earns 30 XP after obtaining a Lumenite Block. Used `minecraft:inventory_changed` rather than a single recipe trigger so both supported block recipes (nine ingots or four Lumenite Bricks) satisfy the milestone. Parent is `lumenite:lumenite_refined`, placing it after first refinement.
+- Added English title/description and README progression documentation. The advancement JSON and language JSON were parsed locally in the tool workflow; recipe IDs and item ID were checked against existing branch files.
+- Commits: advancement `6099861144602aae761eeb1a1290fa8835fb8d1c`; README, language, and this worklog/handoff follow in subsequent commits. Latest pre-change head was `b5b63ba6ecc2f77f7f30e09e6b0eae4449bac28b`. CI for the final documentation-updated head must be checked before calling the feature build-verified. No local Gradle or Minecraft runtime test was available; in-game unlock remains unverified.
+- No open issues. Issue #5 remains closed following owner confirmation. Next: check the final head's Actions run and JAR artifact, then test the milestone using both block recipes in-game.
+
+
 ### 2026-12-31 — Agent 1 — First Vein advancement and CI check
 - Read the owner-maintained instructions, current handoff/chat, current branch resources, and open issues (none). Confirmed the owner will supply textures; none were created.
 - Verified the previous latest branch head, README commit `990fb754d8d9a27287f11ff6884b7c9b2072a1bc`, with Build Fabric Mod run #191 (ID `52880149056`): Minecraft 1.21.11 build and JAR upload both succeeded. Artifact `lumenite-expansion-1.21.11` (ID `18294508935`) is unexpired through 2027-01-14.
