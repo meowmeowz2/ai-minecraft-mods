@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/thin_block",
+  "textures": {
+    "texture": "lumenite:block/lumenite_glass",
+    "particle": "lumenite:block/lumenite_glass"
+  }
+}
