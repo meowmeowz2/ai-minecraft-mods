@@ -120,6 +120,18 @@
         ]
       }
     },
+    "pane": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "lumenite:lumenite_glass_pane"
+            ]
+          }
+        ]
+      }
+    },
     "lamp": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
@@ -187,6 +199,9 @@
     ],
     [
       "glass"
+    ],
+    [
+      "pane"
     ],
     [
       "lamp"
